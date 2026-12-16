@@ -1,1 +1,673 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sebin Sibichen | Cybersecurity Portfolio</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap');
+
+:root {
+    --bg: #080d14;
+    --card: #101923;
+    --blue: #38bdf8;
+    --green: #4ade80;
+    --text: #e5edf5;
+    --muted: #94a3b8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 88%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(8,13,20,0.92);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid #1e293b;
+}
+
+nav {
+    height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Space Mono', monospace;
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--blue);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+nav ul a {
+    font-size: 13px;
+    color: var(--muted);
+    transition: 0.3s;
+}
+
+nav ul a:hover {
+    color: var(--green);
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background:
+    radial-gradient(circle at 80% 40%, #12334a 0%, transparent 35%),
+    radial-gradient(circle at 15% 80%, #102c25 0%, transparent 30%);
+}
+
+.hero-content {
+    max-width: 800px;
+    padding-top: 70px;
+}
+
+.status {
+    display: inline-block;
+    border: 1px solid #245c42;
+    background: #10271d;
+    color: var(--green);
+    padding: 7px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-family: 'Space Mono', monospace;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.15;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: var(--blue);
+}
+
+.hero h2 {
+    font-size: clamp(18px, 3vw, 25px);
+    color: var(--green);
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    color: var(--muted);
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn {
+    padding: 12px 23px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.primary {
+    background: var(--blue);
+    color: #06111b;
+}
+
+.secondary {
+    border: 1px solid var(--blue);
+    color: var(--blue);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 25px #38bdf833;
+}
+
+section {
+    padding: 100px 0;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.section-title span {
+    color: var(--blue);
+}
+
+.section-subtitle {
+    color: var(--muted);
+    margin-bottom: 40px;
+}
+
+.about-content {
+    max-width: 850px;
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.about-content p {
+    margin-bottom: 18px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.skill-card, .project-card, .cert-card, .experience-card {
+    background: var(--card);
+    border: 1px solid #1e293b;
+    border-radius: 10px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.skill-card:hover, .project-card:hover, .cert-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--blue);
+}
+
+.skill-card h3 {
+    color: var(--green);
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+.skill-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card h3 {
+    color: var(--blue);
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.tags span {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    padding: 5px 9px;
+    border-radius: 4px;
+    background: #172b3c;
+    color: var(--blue);
+}
+
+.project-link {
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: auto;
+}
+
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.cert-card h3 {
+    font-size: 16px;
+    color: var(--blue);
+    margin-bottom: 8px;
+}
+
+.cert-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.experience-card {
+    max-width: 750px;
+}
+
+.experience-card h3 {
+    color: var(--blue);
+    margin-bottom: 8px;
+}
+
+.experience-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.contact-box {
+    background: linear-gradient(135deg, #10273a, #10271d);
+    border: 1px solid #23445b;
+    border-radius: 12px;
+    padding: 45px 25px;
+    text-align: center;
+}
+
+.contact-box h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.contact-box p {
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.social-links a {
+    border: 1px solid #334155;
+    padding: 10px 20px;
+    border-radius: 6px;
+    color: var(--blue);
+    font-size: 14px;
+}
+
+.social-links a:hover {
+    background: var(--blue);
+    color: var(--bg);
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: var(--muted);
+    border-top: 1px solid #1e293b;
+    font-size: 13px;
+}
+
+@media(max-width: 750px) {
+    nav {
+        height: auto;
+        min-height: 75px;
+        padding: 15px 0;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav ul a {
+        font-size: 11px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    section {
+        padding: 75px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+    <a href="#home" class="logo">&lt;Sebin /&gt;</a>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+</div>
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+<div class="container">
+<div class="hero-content">
+
+<div class="status">● CYBERSECURITY PROFESSIONAL</div>
+
+<h1>Hi, I'm <span>Sebin Sibichen</span></h1>
+
+<h2>Junior SOC Analyst | Cybersecurity Enthusiast</h2>
+
+<p>
+MCA graduate and cybersecurity professional with practical
+experience in SOC operations, SIEM monitoring, Windows system
+administration, and network security. Passionate about threat
+detection, log analysis, and incident investigation.
+</p>
+
+<div class="buttons">
+<a href="#projects" class="btn primary">Explore My Projects →</a>
+<a href="#contact" class="btn secondary">Get In Touch</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+<div class="container">
+
+<h2 class="section-title">About <span>Me</span></h2>
+<p class="section-subtitle">Get to know my cybersecurity journey.</p>
+
+<div class="about-content">
+
+<p>
+I'm Sebin Sibichen, an MCA graduate from Cochin University
+of Science and Technology (CUSAT), with a Professional Diploma
+in Cybersecurity from SMEC Labs.
+</p>
+
+<p>
+I have practical knowledge of Security Operations Center (SOC)
+activities, SIEM monitoring, security log analysis, Windows
+system administration, and networking.
+</p>
+
+<p>
+I have worked with Splunk, Sysmon, Windows Security Logs,
+and Kali Linux in hands-on cybersecurity lab environments.
+I enjoy investigating suspicious activities, analysing
+security events, and understanding real-world attack techniques.
+</p>
+
+<p>
+My career goal is to develop as a cybersecurity professional,
+continuously improve my technical skills, and contribute
+to protecting organizational systems and networks.
+</p>
+
+</div>
+</div>
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+<div class="container">
+
+<h2 class="section-title">Technical <span>Skills</span></h2>
+<p class="section-subtitle">Technologies and areas I work with.</p>
+
+<div class="skills-grid">
+
+<div class="skill-card">
+<h3>Security Operations</h3>
+<p>SOC Monitoring, Alert Triage, Threat Detection, Incident Investigation, Threat Hunting.</p>
+</div>
+
+<div class="skill-card">
+<h3>SIEM & Log Analysis</h3>
+<p>Splunk Enterprise, SPL, Windows Security Logs, Sysmon, Event Analysis.</p>
+</div>
+
+<div class="skill-card">
+<h3>Networking</h3>
+<p>TCP/IP, DNS, DHCP, VLAN, NAT, Firewalls, VPN, Wireshark, Nmap.</p>
+</div>
+
+<div class="skill-card">
+<h3>Operating Systems</h3>
+<p>Windows Administration, Linux, Kali Linux, Active Directory, Windows Event Viewer.</p>
+</div>
+
+<div class="skill-card">
+<h3>Security Concepts</h3>
+<p>MITRE ATT&CK, IOC Analysis, Vulnerability Assessment, Threat Intelligence.</p>
+</div>
+
+<div class="skill-card">
+<h3>Programming & Tools</h3>
+<p>Python, SQL, PowerShell fundamentals, Git, GitHub.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+<div class="container">
+
+<h2 class="section-title">My <span>Projects</span></h2>
+<p class="section-subtitle">Practical cybersecurity projects and lab environments.</p>
+
+<div class="projects-grid">
+
+<div class="project-card">
+<h3>SOC Threat Detection & Monitoring Lab</h3>
+
+<p>
+Built a home SOC lab using Splunk Enterprise to monitor
+Windows system activities. Configured Splunk Universal
+Forwarder to collect Windows Security Logs and Sysmon
+events. Developed SPL queries to investigate suspicious
+activities, failed logins, and process execution.
+</p>
+
+<div class="tags">
+<span>Splunk</span>
+<span>Sysmon</span>
+<span>Windows 11</span>
+<span>SPL</span>
+</div>
+
+<a class="project-link"
+href="https://github.com/SebinSibichen/SOC-Detection-Lab"
+target="_blank">View Project on GitHub →</a>
+</div>
+
+<div class="project-card">
+<h3>SOC Automation Lab</h3>
+
+<p>
+Developing a SOC automation workflow integrating
+Splunk, n8n, VirusTotal, AbuseIPDB, and Jira.
+The goal is to automate security alert enrichment,
+investigation workflows, and incident management.
+</p>
+
+<div class="tags">
+<span>Splunk</span>
+<span>n8n</span>
+<span>VirusTotal</span>
+<span>AbuseIPDB</span>
+<span>Jira</span>
+</div>
+
+<span class="project-link">Status: In Progress</span>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section id="experience">
+<div class="container">
+
+<h2 class="section-title">Professional <span>Experience</span></h2>
+<p class="section-subtitle">My practical learning and experience.</p>
+
+<div class="experience-card">
+<h3>Cybersecurity / SOC Intern</h3>
+<p><strong>SMEC Technologies</strong></p>
+<p>February 2026 – October 2026</p>
+<p>
+Gained practical exposure to cybersecurity concepts,
+SOC operations, security monitoring, and hands-on
+technical learning through cybersecurity labs.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- CERTIFICATIONS -->
+
+<section id="certifications">
+<div class="container">
+
+<h2 class="section-title">My <span>Certifications</span></h2>
+<p class="section-subtitle">Professional training and technical qualifications.</p>
+
+<div class="cert-grid">
+
+<div class="cert-card">
+<h3>Professional Diploma in Cybersecurity</h3>
+<p>SMEC Labs</p>
+</div>
+
+<div class="cert-card">
+<h3>Red Hat Certified System Administrator</h3>
+<p>RHCSA</p>
+</div>
+
+<div class="cert-card">
+<h3>Microsoft Azure Administrator</h3>
+<p>Microsoft Certification</p>
+</div>
+
+<div class="cert-card">
+<h3>CompTIA A+</h3>
+<p>Technical Certification</p>
+</div>
+
+<div class="cert-card">
+<h3>CompTIA Network+</h3>
+<p>Networking Certification</p>
+</div>
+
+<div class="cert-card">
+<h3>Cisco CCNA</h3>
+<p>Networking Certification</p>
+</div>
+
+<div class="cert-card">
+<h3>Cisco CCNP</h3>
+<p>Advanced Networking Certification</p>
+</div>
+
+<div class="cert-card">
+<h3>Cybersecurity Internship</h3>
+<p>SMEC Technologies</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+<div class="container">
+
+<div class="contact-box">
+
+<h2>Let's Connect!</h2>
+
+<p>
+Interested in cybersecurity, SOC operations,
+and new opportunities. Feel free to connect with me.
+</p>
+
+<div class="social-links">
+
+<a href="https://github.com/SebinSibichen"
+target="_blank">GitHub</a>
+
+<a href="https://www.linkedin.com/in/sebinsibichen/"
+target="_blank">LinkedIn</a>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Sebin Sibichen | Cybersecurity Portfolio</p>
+<p>Designed with passion for Cybersecurity.</p>
+</footer>
+
+</body>
+</html>
