@@ -349,6 +349,34 @@ nav ul a:hover {
 }
 
 /* =========================
+   RESUME PREVIEW
+========================= */
+
+.resume-container {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.resume-viewer {
+    display: block;
+    width: 100%;
+    height: 750px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: white;
+}
+
+.resume-actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* =========================
    EXPERIENCE
 ========================= */
 
@@ -530,6 +558,10 @@ footer {
     section {
         padding: 75px 0;
     }
+
+    .resume-viewer {
+        height: 600px;
+    }
 }
 
 @media(max-width: 480px) {
@@ -553,6 +585,14 @@ footer {
 
     .section-title {
         font-size: 27px;
+    }
+
+    .resume-container {
+        padding: 10px;
+    }
+
+    .resume-viewer {
+        height: 500px;
     }
 }
 
@@ -584,6 +624,7 @@ footer {
 <li><a href="#about">About</a></li>
 <li><a href="#skills">Skills</a></li>
 <li><a href="#projects">Projects</a></li>
+<li><a href="#resume">Resume</a></li>
 <li><a href="#experience">Experience</a></li>
 <li><a href="#certifications">Certifications</a></li>
 <li><a href="#contact">Contact</a></li>
@@ -626,17 +667,14 @@ Explore My Projects →
 Get In Touch
 </a>
 
-<a href="./assets/resume/Sebin_Sibichen-Resume.pdf"
-   class="btn secondary"
-   target="_blank"
-   rel="noopener noreferrer">
-   View Resume ↗
+<a href="#resume" class="btn secondary">
+View Resume ↓
 </a>
 
-<a href="assets/resume/Sebin_Sibichen-Resume.pdf"
+<a href="./assets/resume/Sebin_Sibichen-Resume.pdf"
    class="btn secondary"
    download>
-   Download CV ↓
+Download CV ↓
 </a>
 
 </div>
@@ -809,6 +847,48 @@ security alert enrichment and incident management.
 </div>
 
 <span class="project-link">Status: Planned</span>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- =========================
+     RESUME PREVIEW
+========================= -->
+
+<section id="resume">
+<div class="container">
+
+<h2 class="section-title">My <span>Resume</span></h2>
+
+<p class="section-subtitle">
+Take a look at my professional resume.
+</p>
+
+<div class="resume-container">
+
+<iframe
+    src="./assets/resume/Sebin_Sibichen-Resume.pdf"
+    title="Sebin Sibichen Resume"
+    class="resume-viewer">
+</iframe>
+
+<div class="resume-actions">
+
+<a href="./assets/resume/Sebin_Sibichen-Resume.pdf"
+   class="btn primary"
+   download>
+Download My Resume ↓
+</a>
+
+<a href="./assets/resume/Sebin_Sibichen-Resume.pdf"
+   class="btn secondary"
+   target="_blank"
+   rel="noopener noreferrer">
+Open Resume in New Tab ↗
+</a>
 
 </div>
 
