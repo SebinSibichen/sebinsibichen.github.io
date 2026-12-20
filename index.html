@@ -6,598 +6,612 @@
 <meta name="description" content="Sebin Sibichen - Junior SOC Analyst and Cybersecurity Professional. Explore my cybersecurity projects, technical skills and experience.">
 <meta name="theme-color" content="#080d14">
 <title>Sebin Sibichen | Cybersecurity Portfolio</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 
 <style>
-:root {
-    --bg: #080d14;
-    --card: #101923;
-    --blue: #38bdf8;
-    --green: #4ade80;
-    --text: #e5edf5;
-    --muted: #94a3b8;
-    --border: #1e293b;
+:root{
+    --bg:#080d14;
+    --card:#101923;
+    --blue:#38bdf8;
+    --green:#4ade80;
+    --text:#e5edf5;
+    --muted:#94a3b8;
+    --border:#1e293b
 }
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth
 }
 
-body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: Inter, sans-serif;
-    line-height: 1.7;
+body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:Inter,sans-serif;
+    line-height:1.7
 }
 
-a {
-    text-decoration: none;
-    color: inherit;
+a{
+    text-decoration:none;
+    color:inherit
 }
 
-.container {
-    width: 88%;
-    max-width: 1150px;
-    margin: auto;
+.container{
+    width:88%;
+    max-width:1150px;
+    margin:auto
 }
 
-section {
-    padding: 100px 0;
+section{
+    padding:100px 0
 }
 
-/* NAVIGATION */
-
-header {
-    position: fixed;
-    top: 0;
-    width: 100%;
-    z-index: 1000;
-    background: rgba(8,13,20,.95);
-    backdrop-filter: blur(15px);
-    border-bottom: 1px solid var(--border);
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+    background:rgba(8,13,20,.95);
+    backdrop-filter:blur(15px);
+    border-bottom:1px solid var(--border)
 }
 
-nav {
-    min-height: 75px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+nav{
+    min-height:75px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center
 }
 
-.logo {
-    font-family: "Space Mono", monospace;
-    font-size: 21px;
-    font-weight: bold;
-    color: var(--blue);
+.logo{
+    font-family:"Space Mono",monospace;
+    font-size:21px;
+    font-weight:bold;
+    color:var(--blue)
 }
 
-nav ul {
-    display: flex;
-    list-style: none;
-    gap: 20px;
-    flex-wrap: wrap;
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+    flex-wrap:wrap
 }
 
-nav ul a {
-    font-size: 12px;
-    color: var(--muted);
-    transition: .3s;
+nav ul a{
+    font-size:12px;
+    color:var(--muted);
+    transition:.3s
 }
 
-nav ul a:hover {
-    color: var(--green);
+nav ul a:hover{
+    color:var(--green)
 }
 
-/* HERO SECTION */
-
-.hero {
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    overflow: hidden;
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
     background:
-        radial-gradient(circle at 80% 40%,#12334a 0%,transparent 35%),
-        radial-gradient(circle at 15% 80%,#102c25 0%,transparent 30%);
+    radial-gradient(circle at 80% 40%,#12334a 0%,transparent 35%),
+    radial-gradient(circle at 15% 80%,#102c25 0%,transparent 30%)
 }
 
-.hero-layout {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 55px;
+.hero-layout{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:55px
 }
 
-.hero-content {
-    max-width: 650px;
-    padding-top: 70px;
-    animation: fadeUp 1s ease;
+.hero-content{
+    max-width:650px;
+    padding-top:70px;
+    animation:fadeUp 1s ease
 }
 
-.status {
-    display: inline-block;
-    border: 1px solid #245c42;
-    background: #10271d;
-    color: var(--green);
-    padding: 7px 15px;
-    border-radius: 30px;
-    font-size: 11px;
-    font-family: "Space Mono", monospace;
-    margin-bottom: 25px;
+.status{
+    display:inline-block;
+    border:1px solid #245c42;
+    background:#10271d;
+    color:var(--green);
+    padding:7px 15px;
+    border-radius:30px;
+    font-size:11px;
+    font-family:"Space Mono",monospace;
+    margin-bottom:25px
 }
 
-.hero h1 {
-    font-size: clamp(42px,6vw,70px);
-    line-height: 1.15;
-    margin-bottom: 18px;
+.hero h1{
+    font-size:clamp(42px,6vw,70px);
+    line-height:1.15;
+    margin-bottom:18px
 }
 
-.hero h1 span {
-    color: var(--blue);
+.hero h1 span{
+    color:var(--blue)
 }
 
-.hero h2 {
-    font-size: clamp(18px,3vw,24px);
-    color: var(--green);
-    margin-bottom: 20px;
+.hero h2{
+    font-size:clamp(18px,3vw,24px);
+    color:var(--green);
+    margin-bottom:20px
 }
 
-.hero p {
-    max-width: 620px;
-    color: var(--muted);
-    font-size: 15px;
-    margin-bottom: 30px;
+.hero p{
+    max-width:620px;
+    color:var(--muted);
+    font-size:15px;
+    margin-bottom:30px
 }
 
-.profile-container {
-    animation: fadeIn 1.3s ease;
-    flex-shrink: 0;
+.profile-container{
+    animation:fadeIn 1.3s ease;
+    flex-shrink:0
 }
 
-.profile-photo {
-    width: 330px;
-    height: 390px;
-    object-fit: cover;
-    object-position: center;
-    border-radius: 18px;
-    border: 2px solid var(--blue);
-    box-shadow: 0 0 35px #38bdf833;
-    transition: .4s;
+.profile-photo{
+    width:330px;
+    height:390px;
+    object-fit:cover;
+    object-position:center;
+    border-radius:18px;
+    border:2px solid var(--blue);
+    box-shadow:0 0 35px #38bdf833;
+    transition:.4s
 }
 
-.profile-photo:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 0 45px #4ade8055;
+.profile-photo:hover{
+    transform:translateY(-7px);
+    box-shadow:0 0 45px #4ade8055
 }
 
-/* BUTTONS */
-
-.buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
+.buttons{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px
 }
 
-.btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 12px 23px;
-    border-radius: 6px;
-    font-weight: 600;
-    font-size: 14px;
-    transition: .3s;
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:12px 23px;
+    border-radius:6px;
+    font-weight:600;
+    font-size:14px;
+    transition:.3s
 }
 
-.primary {
-    background: var(--blue);
-    color: #06111b;
+.primary{
+    background:var(--blue);
+    color:#06111b
 }
 
-.secondary {
-    border: 1px solid var(--blue);
-    color: var(--blue);
+.secondary{
+    border:1px solid var(--blue);
+    color:var(--blue)
 }
 
-.btn:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 5px 25px #38bdf833;
+.btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 5px 25px #38bdf833
 }
 
-/* GENERAL SECTIONS */
-
-.section-title {
-    font-size: 32px;
-    margin-bottom: 12px;
+.section-title{
+    font-size:32px;
+    margin-bottom:12px
 }
 
-.section-title span {
-    color: var(--blue);
+.section-title span{
+    color:var(--blue)
 }
 
-.section-subtitle {
-    color: var(--muted);
-    margin-bottom: 40px;
+.section-subtitle{
+    color:var(--muted);
+    margin-bottom:40px
 }
 
-/* ABOUT */
-
-.about-content {
-    max-width: 850px;
-    color: var(--muted);
-    font-size: 15px;
+.about-content{
+    max-width:850px;
+    color:var(--muted);
+    font-size:15px
 }
 
-.about-content p {
-    margin-bottom: 18px;
+.about-content p{
+    margin-bottom:18px
 }
 
 /* SKILLS */
 
-.skills-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-    gap: 20px;
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px
 }
 
 .skill-card,
 .project-card,
 .detection-card,
 .experience-card,
-.cert-card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    transition: .3s;
+.cert-card{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:10px;
+    transition:.3s
 }
 
-.skill-card {
-    padding: 25px;
+.skill-card{
+    padding:25px
 }
 
 .skill-card:hover,
 .project-card:hover,
 .detection-card:hover,
-.cert-card:hover {
-    transform: translateY(-6px);
-    border-color: var(--blue);
+.cert-card:hover{
+    transform:translateY(-6px);
+    border-color:var(--blue)
 }
 
-.skill-card h3 {
-    color: var(--green);
-    margin-bottom: 15px;
-    font-size: 17px;
+.skill-card h3{
+    color:var(--green);
+    margin-bottom:15px;
+    font-size:17px
 }
 
 .skill-card p,
 .project-card p,
 .detection-info p,
 .experience-card p,
-.cert-card p {
-    color: var(--muted);
-    font-size: 14px;
+.cert-card p{
+    color:var(--muted);
+    font-size:14px
 }
 
 /* PROJECTS */
 
-.projects-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
-    gap: 25px;
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px
 }
 
-.project-card {
-    padding: 25px;
-    display: flex;
-    flex-direction: column;
+.project-card{
+    padding:25px;
+    display:flex;
+    flex-direction:column
 }
 
-.project-card h3 {
-    color: var(--blue);
-    margin-bottom: 12px;
+.project-card h3{
+    color:var(--blue);
+    margin-bottom:12px
 }
 
-.project-card p {
-    margin-bottom: 18px;
+.project-card p{
+    margin-bottom:18px
 }
 
-.tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 20px;
+.tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-bottom:20px
 }
 
-.tags span {
-    font-family: "Space Mono",monospace;
-    font-size: 11px;
-    padding: 5px 9px;
-    border-radius: 4px;
-    background: #172b3c;
-    color: var(--blue);
+.tags span{
+    font-family:"Space Mono",monospace;
+    font-size:11px;
+    padding:5px 9px;
+    border-radius:4px;
+    background:#172b3c;
+    color:var(--blue)
 }
 
-.project-link {
-    color: var(--green);
-    font-size: 13px;
-    font-weight: 600;
-    margin-top: auto;
-    display: block;
+.project-link{
+    color:var(--green);
+    font-size:13px;
+    font-weight:600;
+    margin-top:auto;
+    display:block
 }
 
-/* DETECTION GALLERY */
+/* DETECTION EVIDENCE */
 
-#detections {
-    background: #0a111b;
+#detections{
+    background:#0a111b
 }
 
-.detection-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
-    gap: 22px;
+.detection-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:22px
 }
 
-.detection-card {
-    overflow: hidden;
+.detection-card{
+    overflow:hidden
 }
 
-.detection-card:hover {
-    box-shadow: 0 8px 25px #00000055;
+.detection-card:hover{
+    box-shadow:0 8px 25px #00000055
 }
 
-.detection-image {
-    width: 100%;
-    height: 190px;
-    object-fit: cover;
-    display: block;
-    cursor: zoom-in;
-    background: #17212d;
-    border-bottom: 1px solid var(--border);
+.detection-image{
+    width:100%;
+    height:190px;
+    object-fit:cover;
+    display:block;
+    cursor:zoom-in;
+    background:#17212d;
+    border-bottom:1px solid var(--border)
 }
 
-.detection-info {
-    padding: 19px;
+.detection-info{
+    padding:19px
 }
 
-.detection-info h3 {
-    color: var(--blue);
-    font-size: 16px;
-    margin-bottom: 9px;
+.detection-info h3{
+    color:var(--blue);
+    font-size:16px;
+    margin-bottom:9px
 }
 
-.detection-hint {
-    color: var(--green);
-    font-size: 12px;
-    margin-top: 12px;
-    font-family: "Space Mono",monospace;
+.detection-hint{
+    color:var(--green);
+    font-size:12px;
+    margin-top:12px;
+    font-family:"Space Mono",monospace
 }
 
 /* IMAGE LIGHTBOX */
 
-.lightbox {
-    display: none;
-    position: fixed;
-    z-index: 2000;
-    inset: 0;
-    background: rgba(0,0,0,.94);
-    padding: 55px 20px 25px;
-    align-items: center;
-    justify-content: center;
+.lightbox{
+    display:none;
+    position:fixed;
+    z-index:2000;
+    inset:0;
+    background:rgba(0,0,0,.94);
+    padding:55px 20px 25px;
+    align-items:center;
+    justify-content:center
 }
 
-.lightbox.active {
-    display: flex;
+.lightbox.active{
+    display:flex
 }
 
-.lightbox img {
-    max-width: 95%;
-    max-height: 85vh;
-    object-fit: contain;
-    border: 1px solid var(--blue);
-    border-radius: 8px;
+.lightbox img{
+    max-width:95%;
+    max-height:85vh;
+    object-fit:contain;
+    border:1px solid var(--blue);
+    border-radius:8px
 }
 
-.lightbox-close {
-    position: absolute;
-    top: 15px;
-    right: 25px;
-    color: white;
-    font-size: 35px;
-    cursor: pointer;
-    background: none;
-    border: none;
+.lightbox-close{
+    position:absolute;
+    top:15px;
+    right:25px;
+    color:white;
+    font-size:35px;
+    cursor:pointer;
+    background:none;
+    border:none
 }
 
 /* EXPERIENCE */
 
-.experience-card {
-    max-width: 750px;
-    padding: 25px;
+.experience-card{
+    max-width:750px;
+    padding:25px
 }
 
-.experience-card h3 {
-    color: var(--blue);
-    margin-bottom: 8px;
+.experience-card h3{
+    color:var(--blue);
+    margin-bottom:8px
+}
+
+.experience-card .certificate-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    margin-top:20px;
+    padding:10px 20px;
+    border:1px solid var(--blue);
+    border-radius:6px;
+    color:var(--blue);
+    font-size:13px;
+    font-weight:600;
+    transition:.3s
+}
+
+.experience-card .certificate-btn:hover{
+    background:var(--blue);
+    color:var(--bg);
+    transform:translateY(-3px);
+    box-shadow:0 5px 20px #38bdf833
 }
 
 /* CERTIFICATIONS */
 
-.cert-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-    gap: 18px;
+.cert-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:18px
 }
 
-.cert-card {
-    padding: 22px;
+.cert-card{
+    padding:22px
 }
 
-.cert-card:hover {
-    transform: translateY(-5px);
+.cert-card:hover{
+    transform:translateY(-5px)
 }
 
-.cert-card h3 {
-    font-size: 15px;
-    color: var(--blue);
-    margin-bottom: 8px;
+.cert-card h3{
+    font-size:15px;
+    color:var(--blue);
+    margin-bottom:8px
 }
 
 /* CONTACT */
 
-.contact-box {
-    background: linear-gradient(135deg,#10273a,#10271d);
-    border: 1px solid #23445b;
-    border-radius: 12px;
-    padding: 45px 25px;
-    text-align: center;
+.contact-box{
+    background:linear-gradient(135deg,#10273a,#10271d);
+    border:1px solid #23445b;
+    border-radius:12px;
+    padding:45px 25px;
+    text-align:center
 }
 
-.contact-box h2 {
-    font-size: 30px;
-    margin-bottom: 15px;
+.contact-box h2{
+    font-size:30px;
+    margin-bottom:15px
 }
 
-.contact-box p {
-    color: var(--muted);
-    margin-bottom: 25px;
+.contact-box p{
+    color:var(--muted);
+    margin-bottom:25px
 }
 
-.social-links {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 15px;
+.social-links{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px
 }
 
-.social-links a {
-    border: 1px solid #334155;
-    padding: 10px 20px;
-    border-radius: 6px;
-    color: var(--blue);
-    font-size: 14px;
-    transition: .3s;
+.social-links a{
+    border:1px solid #334155;
+    padding:10px 20px;
+    border-radius:6px;
+    color:var(--blue);
+    font-size:14px;
+    transition:.3s
 }
 
-.social-links a:hover {
-    background: var(--blue);
-    color: var(--bg);
+.social-links a:hover{
+    background:var(--blue);
+    color:var(--bg)
 }
 
 /* FOOTER */
 
-footer {
-    text-align: center;
-    padding: 25px;
-    color: var(--muted);
-    border-top: 1px solid var(--border);
-    font-size: 13px;
+footer{
+    text-align:center;
+    padding:25px;
+    color:var(--muted);
+    border-top:1px solid var(--border);
+    font-size:13px
 }
 
 /* ANIMATIONS */
 
-@keyframes fadeUp {
-    from {
-        opacity: 0;
-        transform: translateY(25px);
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(25px)
     }
-    to {
-        opacity: 1;
-        transform: translateY(0);
+    to{
+        opacity:1;
+        transform:translateY(0)
     }
 }
 
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-        transform: translateX(25px);
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateX(25px)
     }
-    to {
-        opacity: 1;
-        transform: translateX(0);
+    to{
+        opacity:1;
+        transform:translateX(0)
     }
 }
 
 /* RESPONSIVE DESIGN */
 
-@media(max-width:850px) {
+@media(max-width:850px){
 
-    .hero-layout {
-        flex-direction: column-reverse;
-        text-align: center;
-        gap: 30px;
-        padding: 120px 0 60px;
+    .hero-layout{
+        flex-direction:column-reverse;
+        text-align:center;
+        gap:30px;
+        padding:120px 0 60px
     }
 
-    .profile-photo {
-        width: 250px;
-        height: 290px;
+    .profile-photo{
+        width:250px;
+        height:290px
     }
 
-    .buttons {
-        justify-content: center;
+    .buttons{
+        justify-content:center
     }
 
-    nav {
-        padding: 15px 0;
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 12px;
+    nav{
+        padding:15px 0;
+        align-items:flex-start;
+        flex-direction:column;
+        gap:12px
     }
 
-    nav ul {
-        gap: 13px;
+    nav ul{
+        gap:13px
     }
 
-    nav ul a {
-        font-size: 11px;
+    nav ul a{
+        font-size:11px
     }
 
-    section {
-        padding: 75px 0;
-    }
-}
-
-@media(max-width:480px) {
-
-    .container {
-        width: 92%;
-    }
-
-    .hero h1 {
-        font-size: 40px;
-    }
-
-    .buttons {
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    .btn {
-        width: 100%;
-    }
-
-    .section-title {
-        font-size: 27px;
-    }
-
-    .detection-image {
-        height: 170px;
+    section{
+        padding:75px 0
     }
 }
 
-@media(prefers-reduced-motion:reduce) {
+@media(max-width:480px){
+
+    .container{
+        width:92%
+    }
+
+    .hero h1{
+        font-size:40px
+    }
+
+    .buttons{
+        flex-direction:column;
+        align-items:stretch
+    }
+
+    .btn{
+        width:100%
+    }
+
+    .section-title{
+        font-size:27px
+    }
+
+    .detection-image{
+        height:170px
+    }
+}
+
+@media(prefers-reduced-motion:reduce){
+
     *,
     *::before,
-    *::after {
-        scroll-behavior: auto!important;
-        animation-duration: .01ms!important;
-        transition-duration: .01ms!important;
+    *::after{
+        scroll-behavior:auto!important;
+        animation-duration:.01ms!important;
+        transition-duration:.01ms!important
     }
 }
+
 </style>
 </head>
 
@@ -617,14 +631,7 @@ footer {
 <li><a href="#skills">Skills</a></li>
 <li><a href="#projects">Projects</a></li>
 <li><a href="#detections">Detection Evidence</a></li>
-
-<!-- RESUME OPENS IN A NEW TAB -->
-<li>
-<a href="./assets/resume/Sebin_Sibichen-Resume.pdf"
-   target="_blank"
-   rel="noopener noreferrer">Resume</a>
-</li>
-
+<li><a href="./assets/resume/Sebin_Sibichen-Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a></li>
 <li><a href="#experience">Experience</a></li>
 <li><a href="#certifications">Certifications</a></li>
 <li><a href="#contact">Contact</a></li>
@@ -634,7 +641,7 @@ footer {
 </div>
 </header>
 
-<!-- HERO SECTION -->
+<!-- HOME -->
 
 <section class="hero" id="home">
 <div class="container">
@@ -642,9 +649,7 @@ footer {
 
 <div class="hero-content">
 
-<div class="status">
-● OPEN TO CYBERSECURITY OPPORTUNITIES
-</div>
+<div class="status">● OPEN TO CYBERSECURITY OPPORTUNITIES</div>
 
 <h1>Hi, I'm <span>Sebin Sibichen</span></h1>
 
@@ -666,18 +671,16 @@ Explore My Projects →
 Get In Touch
 </a>
 
-<!-- VIEW RESUME OPENS PDF IN A NEW TAB -->
 <a href="./assets/resume/Sebin_Sibichen-Resume.pdf"
-   target="_blank"
-   rel="noopener noreferrer"
-   class="btn secondary">
+target="_blank"
+rel="noopener noreferrer"
+class="btn secondary">
 View Resume ↗
 </a>
 
-<!-- DOWNLOAD CV -->
 <a href="./assets/resume/Sebin_Sibichen-Resume.pdf"
-   class="btn secondary"
-   download>
+class="btn secondary"
+download>
 Download CV ↓
 </a>
 
@@ -686,15 +689,15 @@ Download CV ↓
 
 <div class="profile-container">
 <img src="./assets/images/profile.jpeg"
-     alt="Sebin Sibichen - Cybersecurity Analyst"
-     class="profile-photo">
+alt="Sebin Sibichen - Cybersecurity Analyst"
+class="profile-photo">
 </div>
 
 </div>
 </div>
 </section>
 
-<!-- ABOUT SECTION -->
+<!-- ABOUT -->
 
 <section id="about">
 <div class="container">
@@ -709,13 +712,13 @@ Get to know my cybersecurity journey.
 
 <p>
 I'm Sebin Sibichen, an MCA graduate from Cochin University
-of Science and Technology (CUSAT), with a Professional Diploma
-in Cybersecurity from SMEC Labs.
+of Science and Technology (CUSAT), with a Professional
+Diploma in Cybersecurity from SMEC Labs.
 </p>
 
 <p>
-I have practical knowledge of Security Operations Center (SOC)
-activities, SIEM monitoring, security log analysis,
+I have practical knowledge of Security Operations Center
+(SOC) activities, SIEM monitoring, security log analysis,
 Windows system administration, and networking.
 </p>
 
@@ -728,15 +731,15 @@ security events, and understanding real-world attack techniques.
 
 <p>
 My career goal is to develop as a cybersecurity professional,
-continuously improve my technical skills, and contribute
-to protecting organizational systems and networks.
+continuously improve my technical skills, and contribute to
+protecting organizational systems and networks.
 </p>
 
 </div>
 </div>
 </section>
 
-<!-- SKILLS SECTION -->
+<!-- SKILLS -->
 
 <section id="skills">
 <div class="container">
@@ -784,8 +787,8 @@ Active Directory, Windows Event Viewer.
 <div class="skill-card">
 <h3>Security Concepts</h3>
 <p>
-MITRE ATT&amp;CK, IOC Analysis,
-Vulnerability Assessment, Threat Intelligence.
+MITRE ATT&amp;CK, IOC Analysis, Vulnerability
+Assessment, Threat Intelligence.
 </p>
 </div>
 
@@ -800,7 +803,7 @@ Python, SQL, PowerShell fundamentals, Git, GitHub.
 </div>
 </section>
 
-<!-- PROJECTS SECTION -->
+<!-- PROJECTS -->
 
 <section id="projects">
 <div class="container">
@@ -833,9 +836,9 @@ failed logins, and process execution.
 </div>
 
 <a class="project-link"
-   href="https://github.com/SebinSibichen/SOC-Detection-Lab"
-   target="_blank"
-   rel="noopener noreferrer">
+href="https://github.com/SebinSibichen/SOC-Detection-Lab"
+target="_blank"
+rel="noopener noreferrer">
 View Project on GitHub →
 </a>
 
@@ -871,7 +874,7 @@ enrichment and incident management.
 </div>
 </section>
 
-<!-- SOC DETECTION EVIDENCE -->
+<!-- DETECTION EVIDENCE -->
 
 <section id="detections">
 <div class="container">
@@ -891,7 +894,8 @@ scenarios. Select an image to enlarge it.
 <div class="detection-card">
 <img class="detection-image"
 src="./assets/images/detections/01-Splunk-Security-Logs.png"
-alt="Splunk Security Logs" loading="lazy">
+alt="Splunk Security Logs"
+loading="lazy">
 <div class="detection-info">
 <h3>01. Splunk Security Logs</h3>
 <p>Windows Security event collection and monitoring through Splunk.</p>
@@ -902,7 +906,8 @@ alt="Splunk Security Logs" loading="lazy">
 <div class="detection-card">
 <img class="detection-image"
 src="./assets/images/detections/02-Sysmon-EventViewer.png"
-alt="Sysmon Event Viewer" loading="lazy">
+alt="Sysmon Event Viewer"
+loading="lazy">
 <div class="detection-info">
 <h3>02. Sysmon Event Viewer</h3>
 <p>Sysmon telemetry recorded on the Windows lab machine.</p>
@@ -913,7 +918,8 @@ alt="Sysmon Event Viewer" loading="lazy">
 <div class="detection-card">
 <img class="detection-image"
 src="./assets/images/detections/03-Failed-Logons.png"
-alt="Failed Logons" loading="lazy">
+alt="Failed Logons"
+loading="lazy">
 <div class="detection-info">
 <h3>03. Failed Logons</h3>
 <p>Analysis of failed authentication events to identify potentially suspicious login activity.</p>
@@ -924,7 +930,8 @@ alt="Failed Logons" loading="lazy">
 <div class="detection-card">
 <img class="detection-image"
 src="./assets/images/detections/04-Suspicious-Port-Detection.png"
-alt="Suspicious Port Detection" loading="lazy">
+alt="Suspicious Port Detection"
+loading="lazy">
 <div class="detection-info">
 <h3>04. Suspicious Port Detection</h3>
 <p>Monitoring network-related events and investigating connections involving selected ports.</p>
@@ -935,7 +942,8 @@ alt="Suspicious Port Detection" loading="lazy">
 <div class="detection-card">
 <img class="detection-image"
 src="./assets/images/detections/05-Process-Creation.png"
-alt="Process Creation" loading="lazy">
+alt="Process Creation"
+loading="lazy">
 <div class="detection-info">
 <h3>05. Process Creation</h3>
 <p>Monitoring process creation events to understand application and command execution activity.</p>
@@ -946,7 +954,8 @@ alt="Process Creation" loading="lazy">
 <div class="detection-card">
 <img class="detection-image"
 src="./assets/images/detections/06-Credential-Access.png"
-alt="Credential Access" loading="lazy">
+alt="Credential Access"
+loading="lazy">
 <div class="detection-info">
 <h3>06. Credential Access</h3>
 <p>Investigating activity associated with potential credential-access techniques.</p>
@@ -957,7 +966,8 @@ alt="Credential Access" loading="lazy">
 <div class="detection-card">
 <img class="detection-image"
 src="./assets/images/detections/07-Registry-Persistence.png"
-alt="Registry Persistence" loading="lazy">
+alt="Registry Persistence"
+loading="lazy">
 <div class="detection-info">
 <h3>07. Registry Persistence</h3>
 <p>Monitoring registry-related activity that may indicate persistence mechanisms.</p>
@@ -968,7 +978,8 @@ alt="Registry Persistence" loading="lazy">
 <div class="detection-card">
 <img class="detection-image"
 src="./assets/images/detections/08-Encoded-PowerShell.png"
-alt="Encoded PowerShell" loading="lazy">
+alt="Encoded PowerShell"
+loading="lazy">
 <div class="detection-info">
 <h3>08. Encoded PowerShell</h3>
 <p>Investigating encoded PowerShell command execution and potentially suspicious command-line activity.</p>
@@ -979,7 +990,8 @@ alt="Encoded PowerShell" loading="lazy">
 <div class="detection-card">
 <img class="detection-image"
 src="./assets/images/detections/09-Remote-Desktop-Detection.png"
-alt="Remote Desktop Detection" loading="lazy">
+alt="Remote Desktop Detection"
+loading="lazy">
 <div class="detection-info">
 <h3>09. Remote Desktop Detection</h3>
 <p>Monitoring Remote Desktop-related authentication and connection activity.</p>
@@ -990,7 +1002,8 @@ alt="Remote Desktop Detection" loading="lazy">
 <div class="detection-card">
 <img class="detection-image"
 src="./assets/images/detections/10-Scheduled-Tasks.png"
-alt="Scheduled Tasks" loading="lazy">
+alt="Scheduled Tasks"
+loading="lazy">
 <div class="detection-info">
 <h3>10. Scheduled Tasks</h3>
 <p>Investigating scheduled task creation and activity that could be associated with persistence.</p>
@@ -1001,7 +1014,8 @@ alt="Scheduled Tasks" loading="lazy">
 <div class="detection-card">
 <img class="detection-image"
 src="./assets/images/detections/11-Living-Off-The-Land.png"
-alt="Living Off The Land" loading="lazy">
+alt="Living Off The Land"
+loading="lazy">
 <div class="detection-info">
 <h3>11. Living Off The Land</h3>
 <p>Examining the use of legitimate system utilities in potentially suspicious activity.</p>
@@ -1012,7 +1026,8 @@ alt="Living Off The Land" loading="lazy">
 <div class="detection-card">
 <img class="detection-image"
 src="./assets/images/detections/12-Services-Creation.png"
-alt="Services Creation" loading="lazy">
+alt="Services Creation"
+loading="lazy">
 <div class="detection-info">
 <h3>12. Services Creation</h3>
 <p>Monitoring Windows service creation events and investigating newly registered services.</p>
@@ -1023,7 +1038,8 @@ alt="Services Creation" loading="lazy">
 <div class="detection-card">
 <img class="detection-image"
 src="./assets/images/detections/13-Suspicious-Parent-Child-Process.png"
-alt="Suspicious Parent Child Process" loading="lazy">
+alt="Suspicious Parent Child Process"
+loading="lazy">
 <div class="detection-info">
 <h3>13. Suspicious Parent-Child Process</h3>
 <p>Investigating unusual parent-child process relationships to identify potentially suspicious execution chains.</p>
@@ -1034,7 +1050,8 @@ alt="Suspicious Parent Child Process" loading="lazy">
 <div class="detection-card">
 <img class="detection-image"
 src="./assets/images/detections/14-PowerShell-Activity.png"
-alt="PowerShell Activity" loading="lazy">
+alt="PowerShell Activity"
+loading="lazy">
 <div class="detection-info">
 <h3>14. PowerShell Activity</h3>
 <p>Monitoring PowerShell execution and analysing available command and script activity logs.</p>
@@ -1045,38 +1062,39 @@ alt="PowerShell Activity" loading="lazy">
 </div>
 
 <div style="text-align:center;margin-top:40px">
+
 <a href="https://github.com/SebinSibichen/SOC-Detection-Lab"
-   class="btn primary"
-   target="_blank"
-   rel="noopener noreferrer">
+class="btn primary"
+target="_blank"
+rel="noopener noreferrer">
 Explore Complete SOC Lab on GitHub →
 </a>
-</div>
 
+</div>
 </div>
 </section>
 
 <!-- IMAGE LIGHTBOX -->
 
 <div class="lightbox"
-     id="lightbox"
-     role="dialog"
-     aria-modal="true"
-     aria-label="Expanded detection screenshot">
+id="lightbox"
+role="dialog"
+aria-modal="true"
+aria-label="Expanded detection screenshot">
 
 <button class="lightbox-close"
-        id="lightboxClose"
-        aria-label="Close image">
+id="lightboxClose"
+aria-label="Close image">
 &times;
 </button>
 
 <img id="lightboxImage"
-     src=""
-     alt="Expanded SOC detection screenshot">
+src=""
+alt="Expanded SOC detection screenshot">
 
 </div>
 
-<!-- EXPERIENCE SECTION -->
+<!-- PROFESSIONAL EXPERIENCE -->
 
 <section id="experience">
 <div class="container">
@@ -1103,11 +1121,18 @@ learning, SOC concepts, security monitoring, and hands-on
 cybersecurity lab activities.
 </p>
 
+<a href="./assets/certificates/internship-certificate.jpeg"
+target="_blank"
+rel="noopener noreferrer"
+class="certificate-btn">
+View Internship Certificate ↗
+</a>
+
 </div>
 </div>
 </section>
 
-<!-- CERTIFICATIONS SECTION -->
+<!-- CERTIFICATIONS -->
 
 <section id="certifications">
 <div class="container">
@@ -1161,7 +1186,7 @@ Professional training and technical qualifications.
 </div>
 </section>
 
-<!-- CONTACT SECTION -->
+<!-- CONTACT -->
 
 <section id="contact">
 <div class="container">
@@ -1178,14 +1203,14 @@ opportunities. Feel free to connect with me.
 <div class="social-links">
 
 <a href="https://github.com/SebinSibichen"
-   target="_blank"
-   rel="noopener noreferrer">
+target="_blank"
+rel="noopener noreferrer">
 GitHub
 </a>
 
 <a href="https://www.linkedin.com/in/sebinsibichen/"
-   target="_blank"
-   rel="noopener noreferrer">
+target="_blank"
+rel="noopener noreferrer">
 LinkedIn
 </a>
 
@@ -1197,23 +1222,29 @@ LinkedIn
 <!-- FOOTER -->
 
 <footer>
+
 <p>© 2026 Sebin Sibichen | Cybersecurity Portfolio</p>
+
 <p>Designed with passion for Cybersecurity.</p>
+
 </footer>
 
-<!-- JAVASCRIPT: IMAGE LIGHTBOX -->
+<!-- JAVASCRIPT -->
 
 <script>
 
 const lightbox = document.getElementById("lightbox");
+
 const lightboxImage = document.getElementById("lightboxImage");
+
 const lightboxClose = document.getElementById("lightboxClose");
 
 document.querySelectorAll(".detection-image").forEach(image => {
 
-    image.addEventListener("click", function() {
+    image.addEventListener("click", function(){
 
         lightboxImage.src = this.src;
+
         lightboxImage.alt = this.alt;
 
         lightbox.classList.add("active");
@@ -1222,9 +1253,10 @@ document.querySelectorAll(".detection-image").forEach(image => {
 
 });
 
-function closeLightbox() {
+function closeLightbox(){
 
     lightbox.classList.remove("active");
+
     lightboxImage.src = "";
 
 }
@@ -1233,16 +1265,20 @@ lightboxClose.addEventListener("click", closeLightbox);
 
 lightbox.addEventListener("click", event => {
 
-    if (event.target === lightbox) {
+    if(event.target === lightbox){
+
         closeLightbox();
+
     }
 
 });
 
 document.addEventListener("keydown", event => {
 
-    if (event.key === "Escape") {
+    if(event.key === "Escape"){
+
         closeLightbox();
+
     }
 
 });
