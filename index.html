@@ -1,13 +1,23 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Sebin Sibichen - Junior SOC Analyst and Cybersecurity Professional. Explore my cybersecurity projects, technical skills and experience.">
+
 <title>Sebin Sibichen | Cybersecurity Portfolio</title>
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap');
+
+/* =========================
+   GLOBAL SETTINGS
+========================= */
 
 :root {
     --bg: #080d14;
@@ -16,6 +26,7 @@
     --green: #4ade80;
     --text: #e5edf5;
     --muted: #94a3b8;
+    --border: #1e293b;
 }
 
 * {
@@ -43,14 +54,22 @@ a {
     margin: auto;
 }
 
+section {
+    padding: 100px 0;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
 header {
     position: fixed;
     top: 0;
     width: 100%;
     z-index: 1000;
-    background: rgba(8,13,20,0.92);
+    background: rgba(8,13,20,0.95);
     backdrop-filter: blur(15px);
-    border-bottom: 1px solid #1e293b;
+    border-bottom: 1px solid var(--border);
 }
 
 nav {
@@ -62,7 +81,7 @@ nav {
 
 .logo {
     font-family: 'Space Mono', monospace;
-    font-size: 20px;
+    font-size: 21px;
     font-weight: bold;
     color: var(--blue);
 }
@@ -70,7 +89,7 @@ nav {
 nav ul {
     display: flex;
     list-style: none;
-    gap: 28px;
+    gap: 27px;
 }
 
 nav ul a {
@@ -83,20 +102,32 @@ nav ul a:hover {
     color: var(--green);
 }
 
+/* =========================
+   HERO / HOME
+========================= */
+
 .hero {
     min-height: 100vh;
     display: flex;
     align-items: center;
-    position: relative;
     overflow: hidden;
+
     background:
     radial-gradient(circle at 80% 40%, #12334a 0%, transparent 35%),
     radial-gradient(circle at 15% 80%, #102c25 0%, transparent 30%);
 }
 
+.hero-layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 55px;
+}
+
 .hero-content {
-    max-width: 800px;
+    max-width: 650px;
     padding-top: 70px;
+    animation: fadeUp 1s ease;
 }
 
 .status {
@@ -106,15 +137,15 @@ nav ul a:hover {
     color: var(--green);
     padding: 7px 15px;
     border-radius: 30px;
-    font-size: 12px;
+    font-size: 11px;
     font-family: 'Space Mono', monospace;
     margin-bottom: 25px;
 }
 
 .hero h1 {
-    font-size: clamp(42px, 7vw, 76px);
+    font-size: clamp(42px, 6vw, 70px);
     line-height: 1.15;
-    margin-bottom: 15px;
+    margin-bottom: 18px;
 }
 
 .hero h1 span {
@@ -122,17 +153,42 @@ nav ul a:hover {
 }
 
 .hero h2 {
-    font-size: clamp(18px, 3vw, 25px);
+    font-size: clamp(18px, 3vw, 24px);
     color: var(--green);
     margin-bottom: 20px;
 }
 
 .hero p {
-    max-width: 650px;
+    max-width: 620px;
     color: var(--muted);
-    font-size: 16px;
+    font-size: 15px;
     margin-bottom: 30px;
 }
+
+.profile-container {
+    animation: fadeIn 1.3s ease;
+    flex-shrink: 0;
+}
+
+.profile-photo {
+    width: 330px;
+    height: 390px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 18px;
+    border: 2px solid var(--blue);
+    box-shadow: 0 0 35px #38bdf833;
+    transition: 0.4s;
+}
+
+.profile-photo:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 0 45px #4ade8055;
+}
+
+/* =========================
+   BUTTONS
+========================= */
 
 .buttons {
     display: flex;
@@ -163,9 +219,9 @@ nav ul a:hover {
     box-shadow: 0 5px 25px #38bdf833;
 }
 
-section {
-    padding: 100px 0;
-}
+/* =========================
+   SECTION HEADINGS
+========================= */
 
 .section-title {
     font-size: 32px;
@@ -181,15 +237,23 @@ section {
     margin-bottom: 40px;
 }
 
+/* =========================
+   ABOUT
+========================= */
+
 .about-content {
     max-width: 850px;
     color: var(--muted);
-    font-size: 16px;
+    font-size: 15px;
 }
 
 .about-content p {
     margin-bottom: 18px;
 }
+
+/* =========================
+   SKILLS
+========================= */
 
 .skills-grid {
     display: grid;
@@ -197,15 +261,15 @@ section {
     gap: 20px;
 }
 
-.skill-card, .project-card, .cert-card, .experience-card {
+.skill-card {
     background: var(--card);
-    border: 1px solid #1e293b;
+    border: 1px solid var(--border);
     border-radius: 10px;
     padding: 25px;
     transition: 0.3s;
 }
 
-.skill-card:hover, .project-card:hover, .cert-card:hover {
+.skill-card:hover {
     transform: translateY(-6px);
     border-color: var(--blue);
 }
@@ -221,6 +285,10 @@ section {
     font-size: 14px;
 }
 
+/* =========================
+   PROJECTS
+========================= */
+
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -228,8 +296,18 @@ section {
 }
 
 .project-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 25px;
     display: flex;
     flex-direction: column;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--blue);
 }
 
 .project-card h3 {
@@ -266,25 +344,16 @@ section {
     margin-top: auto;
 }
 
-.cert-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 18px;
-}
-
-.cert-card h3 {
-    font-size: 16px;
-    color: var(--blue);
-    margin-bottom: 8px;
-}
-
-.cert-card p {
-    color: var(--muted);
-    font-size: 13px;
-}
+/* =========================
+   EXPERIENCE
+========================= */
 
 .experience-card {
     max-width: 750px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 25px;
 }
 
 .experience-card h3 {
@@ -296,6 +365,44 @@ section {
     color: var(--muted);
     font-size: 14px;
 }
+
+/* =========================
+   CERTIFICATIONS
+========================= */
+
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.cert-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 22px;
+    transition: 0.3s;
+}
+
+.cert-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--blue);
+}
+
+.cert-card h3 {
+    font-size: 15px;
+    color: var(--blue);
+    margin-bottom: 8px;
+}
+
+.cert-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* =========================
+   CONTACT
+========================= */
 
 .contact-box {
     background: linear-gradient(135deg, #10273a, #10271d);
@@ -328,6 +435,7 @@ section {
     border-radius: 6px;
     color: var(--blue);
     font-size: 14px;
+    transition: 0.3s;
 }
 
 .social-links a:hover {
@@ -335,15 +443,68 @@ section {
     color: var(--bg);
 }
 
+/* =========================
+   FOOTER
+========================= */
+
 footer {
     text-align: center;
     padding: 25px;
     color: var(--muted);
-    border-top: 1px solid #1e293b;
+    border-top: 1px solid var(--border);
     font-size: 13px;
 }
 
-@media(max-width: 750px) {
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateX(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media(max-width: 850px) {
+
+    .hero-layout {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 30px;
+        padding: 120px 0 60px;
+    }
+
+    .profile-photo {
+        width: 250px;
+        height: 290px;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
     nav {
         height: auto;
         min-height: 75px;
@@ -362,31 +523,42 @@ footer {
         font-size: 11px;
     }
 
-    .hero h1 {
-        font-size: 43px;
-    }
-
     section {
         padding: 75px 0;
     }
 }
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
 </style>
 </head>
 
 <body>
 
+<!-- NAVIGATION -->
+
 <header>
 <div class="container">
 <nav>
-    <a href="#home" class="logo">&lt;Sebin /&gt;</a>
-    <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
+
+<a href="#home" class="logo">&lt;Sebin /&gt;</a>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#certifications">Certifications</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
 </nav>
 </div>
 </header>
@@ -395,24 +567,37 @@ footer {
 
 <section class="hero" id="home">
 <div class="container">
+
+<div class="hero-layout">
+
 <div class="hero-content">
 
-<div class="status">● CYBERSECURITY PROFESSIONAL</div>
+<div class="status">● OPEN TO CYBERSECURITY OPPORTUNITIES</div>
 
 <h1>Hi, I'm <span>Sebin Sibichen</span></h1>
 
-<h2>Junior SOC Analyst | Cybersecurity Enthusiast</h2>
+<h2>Junior SOC Analyst | Cybersecurity Analyst</h2>
 
 <p>
-MCA graduate and cybersecurity professional with practical
-experience in SOC operations, SIEM monitoring, Windows system
-administration, and network security. Passionate about threat
-detection, log analysis, and incident investigation.
+MCA graduate with a Professional Diploma in Cybersecurity.
+Interested in SOC operations, SIEM monitoring, threat detection,
+log analysis and incident investigation.
 </p>
 
 <div class="buttons">
 <a href="#projects" class="btn primary">Explore My Projects →</a>
 <a href="#contact" class="btn secondary">Get In Touch</a>
+</div>
+
+</div>
+
+<div class="profile-container">
+
+<img
+src="assets/images/profile.jpg"
+alt="Sebin Sibichen - Cybersecurity Analyst"
+class="profile-photo">
+
 </div>
 
 </div>
@@ -425,6 +610,7 @@ detection, log analysis, and incident investigation.
 <div class="container">
 
 <h2 class="section-title">About <span>Me</span></h2>
+
 <p class="section-subtitle">Get to know my cybersecurity journey.</p>
 
 <div class="about-content">
@@ -464,6 +650,7 @@ to protecting organizational systems and networks.
 <div class="container">
 
 <h2 class="section-title">Technical <span>Skills</span></h2>
+
 <p class="section-subtitle">Technologies and areas I work with.</p>
 
 <div class="skills-grid">
@@ -508,11 +695,13 @@ to protecting organizational systems and networks.
 <div class="container">
 
 <h2 class="section-title">My <span>Projects</span></h2>
+
 <p class="section-subtitle">Practical cybersecurity projects and lab environments.</p>
 
 <div class="projects-grid">
 
 <div class="project-card">
+
 <h3>SOC Threat Detection & Monitoring Lab</h3>
 
 <p>
@@ -532,17 +721,20 @@ activities, failed logins, and process execution.
 
 <a class="project-link"
 href="https://github.com/SebinSibichen/SOC-Detection-Lab"
-target="_blank">View Project on GitHub →</a>
+target="_blank" rel="noopener noreferrer">
+View Project on GitHub →
+</a>
+
 </div>
 
 <div class="project-card">
+
 <h3>SOC Automation Lab</h3>
 
 <p>
-Developing a SOC automation workflow integrating
-Splunk, n8n, VirusTotal, AbuseIPDB, and Jira.
-The goal is to automate security alert enrichment,
-investigation workflows, and incident management.
+Planned SOC automation workflow integrating Splunk,
+n8n, VirusTotal, AbuseIPDB, and Jira to automate
+security alert enrichment and incident management.
 </p>
 
 <div class="tags">
@@ -553,7 +745,8 @@ investigation workflows, and incident management.
 <span>Jira</span>
 </div>
 
-<span class="project-link">Status: In Progress</span>
+<span class="project-link">Status: Planned / In Progress</span>
+
 </div>
 
 </div>
@@ -566,19 +759,24 @@ investigation workflows, and incident management.
 <div class="container">
 
 <h2 class="section-title">Professional <span>Experience</span></h2>
+
 <p class="section-subtitle">My practical learning and experience.</p>
 
 <div class="experience-card">
-<h3>Cybersecurity / SOC Intern</h3>
-<p><strong>SMEC Technologies</strong></p>
-<p>February 2026 – October 2026</p>
-<p>
-Gained practical exposure to cybersecurity concepts,
-SOC operations, security monitoring, and hands-on
-technical learning through cybersecurity labs.
-</p>
-</div>
 
+<h3>Cybersecurity / SOC Intern</h3>
+
+<p><strong>SMEC Technologies</strong></p>
+
+<p>February 2026 – October 2026</p>
+
+<p>
+Cybersecurity internship experience involving technical
+learning, SOC concepts, security monitoring, and
+hands-on cybersecurity lab activities.
+</p>
+
+</div>
 </div>
 </section>
 
@@ -588,6 +786,7 @@ technical learning through cybersecurity labs.
 <div class="container">
 
 <h2 class="section-title">My <span>Certifications</span></h2>
+
 <p class="section-subtitle">Professional training and technical qualifications.</p>
 
 <div class="cert-grid">
@@ -627,11 +826,6 @@ technical learning through cybersecurity labs.
 <p>Advanced Networking Certification</p>
 </div>
 
-<div class="cert-card">
-<h3>Cybersecurity Internship</h3>
-<p>SMEC Technologies</p>
-</div>
-
 </div>
 </div>
 </section>
@@ -653,10 +847,10 @@ and new opportunities. Feel free to connect with me.
 <div class="social-links">
 
 <a href="https://github.com/SebinSibichen"
-target="_blank">GitHub</a>
+target="_blank" rel="noopener noreferrer">GitHub</a>
 
 <a href="https://www.linkedin.com/in/sebinsibichen/"
-target="_blank">LinkedIn</a>
+target="_blank" rel="noopener noreferrer">LinkedIn</a>
 
 </div>
 
@@ -664,10 +858,16 @@ target="_blank">LinkedIn</a>
 </div>
 </section>
 
+<!-- FOOTER -->
+
 <footer>
+
 <p>© 2026 Sebin Sibichen | Cybersecurity Portfolio</p>
+
 <p>Designed with passion for Cybersecurity.</p>
+
 </footer>
 
 </body>
 </html>
+```
