@@ -1,1031 +1,1226 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+\<!DOCTYPE html>
 
-<meta name="description" content="Sebin Sibichen - Junior SOC Analyst and Cybersecurity Professional. Explore my cybersecurity projects, technical skills and experience.">
+\<html lang="en">
+\<head>
+\<meta charset="UTF-8">
+\<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="theme-color" content="#080d14">
+\<meta name="description" content="Sebin Sibichen - Junior SOC Analyst and Cybersecurity Professional. Explore my cybersecurity projects, technical skills and experience.">
 
-<title>Sebin Sibichen | Cybersecurity Portfolio</title>
+\<meta name="theme-color" content="#080d14">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+\<title>Sebin Sibichen | Cybersecurity Portfolio\</title>
 
-<style>
+\<link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com)">
+\<link rel="preconnect" href="[https://fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+\<link href="[https://fonts.googleapis.com/css2?family=Inter\:wght@400;500;600;700;800&family=Space+Mono\:wght@400;700&display=swap](https://fonts.googleapis.com/css2?family=Inter\:wght@400;500;600;700;800\&family=Space+Mono\:wght@400;700\&display=swap)" rel="stylesheet">
 
-/* =========================
-   GLOBAL SETTINGS
-========================= */
-
-:root {
-    --bg: #080d14;
-    --card: #101923;
-    --blue: #38bdf8;
-    --green: #4ade80;
-    --text: #e5edf5;
-    --muted: #94a3b8;
-    --border: #1e293b;
+\<style>
+\:root {
+&#x20;   \--bg: #080d14;
+&#x20;   \--card: #101923;
+&#x20;   \--blue: #38bdf8;
+&#x20;   \--green: #4ade80;
+&#x20;   \--text: #e5edf5;
+&#x20;   \--muted: #94a3b8;
+&#x20;   \--border: #1e293b;
 }
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+\* {
+&#x20;   margin: 0;
+&#x20;   padding: 0;
+&#x20;   box-sizing: border-box;
+&#x20;   scroll-behavior: smooth;
 }
 
 body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: 'Inter', sans-serif;
-    line-height: 1.7;
+&#x20;   background: var(--bg);
+&#x20;   color: var(--text);
+&#x20;   font-family: 'Inter', sans-serif;
+&#x20;   line-height: 1.7;
 }
 
 a {
-    text-decoration: none;
-    color: inherit;
+&#x20;   text-decoration: none;
+&#x20;   color: inherit;
 }
 
 .container {
-    width: 88%;
-    max-width: 1150px;
-    margin: auto;
+&#x20;   width: 88%;
+&#x20;   max-width: 1150px;
+&#x20;   margin: auto;
 }
 
 section {
-    padding: 100px 0;
+&#x20;   padding: 100px 0;
 }
 
-/* =========================
-   NAVIGATION
-========================= */
+/\* NAVIGATION \*/
 
 header {
-    position: fixed;
-    top: 0;
-    width: 100%;
-    z-index: 1000;
-    background: rgba(8,13,20,0.95);
-    backdrop-filter: blur(15px);
-    border-bottom: 1px solid var(--border);
+&#x20;   position: fixed;
+&#x20;   top: 0;
+&#x20;   width: 100%;
+&#x20;   z-index: 1000;
+&#x20;   background: rgba(8,13,20,0.95);
+&#x20;   backdrop-filter: blur(15px);
+&#x20;   border-bottom: 1px solid var(--border);
 }
 
 nav {
-    height: 75px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+&#x20;   min-height: 75px;
+&#x20;   display: flex;
+&#x20;   justify-content: space-between;
+&#x20;   align-items: center;
 }
 
 .logo {
-    font-family: 'Space Mono', monospace;
-    font-size: 21px;
-    font-weight: bold;
-    color: var(--blue);
+&#x20;   font-family: 'Space Mono', monospace;
+&#x20;   font-size: 21px;
+&#x20;   font-weight: bold;
+&#x20;   color: var(--blue);
 }
 
 nav ul {
-    display: flex;
-    list-style: none;
-    gap: 27px;
+&#x20;   display: flex;
+&#x20;   list-style: none;
+&#x20;   gap: 20px;
+&#x20;   flex-wrap: wrap;
 }
 
 nav ul a {
-    font-size: 13px;
-    color: var(--muted);
-    transition: 0.3s;
+&#x20;   font-size: 12px;
+&#x20;   color: var(--muted);
+&#x20;   transition: 0.3s;
 }
 
-nav ul a:hover {
-    color: var(--green);
+nav ul a\:hover {
+&#x20;   color: var(--green);
 }
 
-/* =========================
-   HERO / HOME
-========================= */
+/\* HERO \*/
 
 .hero {
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    overflow: hidden;
-
-    background:
-    radial-gradient(circle at 80% 40%, #12334a 0%, transparent 35%),
-    radial-gradient(circle at 15% 80%, #102c25 0%, transparent 30%);
+&#x20;   min-height: 100vh;
+&#x20;   display: flex;
+&#x20;   align-items: center;
+&#x20;   overflow: hidden;
+&#x20;   background:
+&#x20;   radial-gradient(circle at 80% 40%, #12334a 0%, transparent 35%),
+&#x20;   radial-gradient(circle at 15% 80%, #102c25 0%, transparent 30%);
 }
 
 .hero-layout {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 55px;
+&#x20;   display: flex;
+&#x20;   align-items: center;
+&#x20;   justify-content: space-between;
+&#x20;   gap: 55px;
 }
 
 .hero-content {
-    max-width: 650px;
-    padding-top: 70px;
-    animation: fadeUp 1s ease;
+&#x20;   max-width: 650px;
+&#x20;   padding-top: 70px;
+&#x20;   animation: fadeUp 1s ease;
 }
 
 .status {
-    display: inline-block;
-    border: 1px solid #245c42;
-    background: #10271d;
-    color: var(--green);
-    padding: 7px 15px;
-    border-radius: 30px;
-    font-size: 11px;
-    font-family: 'Space Mono', monospace;
-    margin-bottom: 25px;
+&#x20;   display: inline-block;
+&#x20;   border: 1px solid #245c42;
+&#x20;   background: #10271d;
+&#x20;   color: var(--green);
+&#x20;   padding: 7px 15px;
+&#x20;   border-radius: 30px;
+&#x20;   font-size: 11px;
+&#x20;   font-family: 'Space Mono', monospace;
+&#x20;   margin-bottom: 25px;
 }
 
 .hero h1 {
-    font-size: clamp(42px, 6vw, 70px);
-    line-height: 1.15;
-    margin-bottom: 18px;
+&#x20;   font-size: clamp(42px, 6vw, 70px);
+&#x20;   line-height: 1.15;
+&#x20;   margin-bottom: 18px;
 }
 
 .hero h1 span {
-    color: var(--blue);
+&#x20;   color: var(--blue);
 }
 
 .hero h2 {
-    font-size: clamp(18px, 3vw, 24px);
-    color: var(--green);
-    margin-bottom: 20px;
+&#x20;   font-size: clamp(18px, 3vw, 24px);
+&#x20;   color: var(--green);
+&#x20;   margin-bottom: 20px;
 }
 
 .hero p {
-    max-width: 620px;
-    color: var(--muted);
-    font-size: 15px;
-    margin-bottom: 30px;
+&#x20;   max-width: 620px;
+&#x20;   color: var(--muted);
+&#x20;   font-size: 15px;
+&#x20;   margin-bottom: 30px;
 }
 
 .profile-container {
-    animation: fadeIn 1.3s ease;
-    flex-shrink: 0;
+&#x20;   animation: fadeIn 1.3s ease;
+&#x20;   flex-shrink: 0;
 }
 
 .profile-photo {
-    width: 330px;
-    height: 390px;
-    object-fit: cover;
-    object-position: center;
-    border-radius: 18px;
-    border: 2px solid var(--blue);
-    box-shadow: 0 0 35px #38bdf833;
-    transition: 0.4s;
+&#x20;   width: 330px;
+&#x20;   height: 390px;
+&#x20;   object-fit: cover;
+&#x20;   object-position: center;
+&#x20;   border-radius: 18px;
+&#x20;   border: 2px solid var(--blue);
+&#x20;   box-shadow: 0 0 35px #38bdf833;
+&#x20;   transition: 0.4s;
 }
 
-.profile-photo:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 0 45px #4ade8055;
+.profile-photo\:hover {
+&#x20;   transform: translateY(-7px);
+&#x20;   box-shadow: 0 0 45px #4ade8055;
 }
 
-/* =========================
-   BUTTONS
-========================= */
+/\* BUTTONS \*/
 
 .buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
+&#x20;   display: flex;
+&#x20;   flex-wrap: wrap;
+&#x20;   gap: 15px;
 }
 
 .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 12px 23px;
-    border-radius: 6px;
-    font-weight: 600;
-    font-size: 14px;
-    transition: 0.3s;
+&#x20;   display: inline-flex;
+&#x20;   align-items: center;
+&#x20;   justify-content: center;
+&#x20;   padding: 12px 23px;
+&#x20;   border-radius: 6px;
+&#x20;   font-weight: 600;
+&#x20;   font-size: 14px;
+&#x20;   transition: 0.3s;
 }
 
 .primary {
-    background: var(--blue);
-    color: #06111b;
+&#x20;   background: var(--blue);
+&#x20;   color: #06111b;
 }
 
 .secondary {
-    border: 1px solid var(--blue);
-    color: var(--blue);
+&#x20;   border: 1px solid var(--blue);
+&#x20;   color: var(--blue);
 }
 
-.btn:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 5px 25px #38bdf833;
+.btn\:hover {
+&#x20;   transform: translateY(-4px);
+&#x20;   box-shadow: 0 5px 25px #38bdf833;
 }
 
-/* =========================
-   SECTION HEADINGS
-========================= */
+/\* SECTION HEADINGS \*/
 
 .section-title {
-    font-size: 32px;
-    margin-bottom: 12px;
+&#x20;   font-size: 32px;
+&#x20;   margin-bottom: 12px;
 }
 
 .section-title span {
-    color: var(--blue);
+&#x20;   color: var(--blue);
 }
 
 .section-subtitle {
-    color: var(--muted);
-    margin-bottom: 40px;
+&#x20;   color: var(--muted);
+&#x20;   margin-bottom: 40px;
 }
 
-/* =========================
-   ABOUT
-========================= */
+/\* ABOUT \*/
 
 .about-content {
-    max-width: 850px;
-    color: var(--muted);
-    font-size: 15px;
+&#x20;   max-width: 850px;
+&#x20;   color: var(--muted);
+&#x20;   font-size: 15px;
 }
 
 .about-content p {
-    margin-bottom: 18px;
+&#x20;   margin-bottom: 18px;
 }
 
-/* =========================
-   SKILLS
-========================= */
+/\* SKILLS \*/
 
 .skills-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
+&#x20;   display: grid;
+&#x20;   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+&#x20;   gap: 20px;
 }
 
 .skill-card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 25px;
-    transition: 0.3s;
+&#x20;   background: var(--card);
+&#x20;   border: 1px solid var(--border);
+&#x20;   border-radius: 10px;
+&#x20;   padding: 25px;
+&#x20;   transition: 0.3s;
 }
 
-.skill-card:hover {
-    transform: translateY(-6px);
-    border-color: var(--blue);
+.skill-card\:hover {
+&#x20;   transform: translateY(-6px);
+&#x20;   border-color: var(--blue);
 }
 
 .skill-card h3 {
-    color: var(--green);
-    margin-bottom: 15px;
-    font-size: 17px;
+&#x20;   color: var(--green);
+&#x20;   margin-bottom: 15px;
+&#x20;   font-size: 17px;
 }
 
 .skill-card p {
-    color: var(--muted);
-    font-size: 14px;
+&#x20;   color: var(--muted);
+&#x20;   font-size: 14px;
 }
 
-/* =========================
-   PROJECTS
-========================= */
+/\* PROJECTS \*/
 
 .projects-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 25px;
+&#x20;   display: grid;
+&#x20;   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+&#x20;   gap: 25px;
 }
 
 .project-card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 25px;
-    display: flex;
-    flex-direction: column;
-    transition: 0.3s;
+&#x20;   background: var(--card);
+&#x20;   border: 1px solid var(--border);
+&#x20;   border-radius: 10px;
+&#x20;   padding: 25px;
+&#x20;   display: flex;
+&#x20;   flex-direction: column;
+&#x20;   transition: 0.3s;
 }
 
-.project-card:hover {
-    transform: translateY(-6px);
-    border-color: var(--blue);
+.project-card\:hover {
+&#x20;   transform: translateY(-6px);
+&#x20;   border-color: var(--blue);
 }
 
 .project-card h3 {
-    color: var(--blue);
-    margin-bottom: 12px;
+&#x20;   color: var(--blue);
+&#x20;   margin-bottom: 12px;
 }
 
 .project-card p {
-    color: var(--muted);
-    font-size: 14px;
-    margin-bottom: 18px;
+&#x20;   color: var(--muted);
+&#x20;   font-size: 14px;
+&#x20;   margin-bottom: 18px;
 }
 
 .tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 20px;
+&#x20;   display: flex;
+&#x20;   flex-wrap: wrap;
+&#x20;   gap: 8px;
+&#x20;   margin-bottom: 20px;
 }
 
 .tags span {
-    font-family: 'Space Mono', monospace;
-    font-size: 11px;
-    padding: 5px 9px;
-    border-radius: 4px;
-    background: #172b3c;
-    color: var(--blue);
+&#x20;   font-family: 'Space Mono', monospace;
+&#x20;   font-size: 11px;
+&#x20;   padding: 5px 9px;
+&#x20;   border-radius: 4px;
+&#x20;   background: #172b3c;
+&#x20;   color: var(--blue);
 }
 
 .project-link {
-    color: var(--green);
-    font-size: 13px;
-    font-weight: 600;
-    margin-top: auto;
+&#x20;   color: var(--green);
+&#x20;   font-size: 13px;
+&#x20;   font-weight: 600;
+&#x20;   margin-top: auto;
 }
 
-/* =========================
-   RESUME PREVIEW
-========================= */
+/\* DETECTION EVIDENCE GALLERY \*/
+
+\#detections {
+&#x20;   background: #0a111b;
+}
+
+.detection-grid {
+&#x20;   display: grid;
+&#x20;   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+&#x20;   gap: 22px;
+}
+
+.detection-card {
+&#x20;   background: var(--card);
+&#x20;   border: 1px solid var(--border);
+&#x20;   border-radius: 10px;
+&#x20;   overflow: hidden;
+&#x20;   transition: 0.3s;
+}
+
+.detection-card\:hover {
+&#x20;   transform: translateY(-6px);
+&#x20;   border-color: var(--blue);
+&#x20;   box-shadow: 0 8px 25px #00000055;
+}
+
+.detection-image {
+&#x20;   width: 100%;
+&#x20;   height: 190px;
+&#x20;   object-fit: cover;
+&#x20;   display: block;
+&#x20;   cursor: zoom-in;
+&#x20;   background: #17212d;
+&#x20;   border-bottom: 1px solid var(--border);
+}
+
+.detection-info {
+&#x20;   padding: 19px;
+}
+
+.detection-info h3 {
+&#x20;   color: var(--blue);
+&#x20;   font-size: 16px;
+&#x20;   margin-bottom: 9px;
+}
+
+.detection-info p {
+&#x20;   color: var(--muted);
+&#x20;   font-size: 13px;
+}
+
+.detection-hint {
+&#x20;   color: var(--green);
+&#x20;   font-size: 12px;
+&#x20;   margin-top: 12px;
+&#x20;   font-family: 'Space Mono', monospace;
+}
+
+/\* IMAGE LIGHTBOX \*/
+
+.lightbox {
+&#x20;   display: none;
+&#x20;   position: fixed;
+&#x20;   z-index: 2000;
+&#x20;   inset: 0;
+&#x20;   background: rgba(0,0,0,0.94);
+&#x20;   padding: 55px 20px 25px;
+&#x20;   align-items: center;
+&#x20;   justify-content: center;
+}
+
+.lightbox.active {
+&#x20;   display: flex;
+}
+
+.lightbox img {
+&#x20;   max-width: 95%;
+&#x20;   max-height: 85vh;
+&#x20;   object-fit: contain;
+&#x20;   border: 1px solid var(--blue);
+&#x20;   border-radius: 8px;
+}
+
+.lightbox-close {
+&#x20;   position: absolute;
+&#x20;   top: 15px;
+&#x20;   right: 25px;
+&#x20;   color: white;
+&#x20;   font-size: 35px;
+&#x20;   cursor: pointer;
+&#x20;   background: none;
+&#x20;   border: none;
+}
+
+.lightbox-close\:hover {
+&#x20;   color: var(--green);
+}
+
+/\* RESUME \*/
 
 .resume-container {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 20px;
+&#x20;   background: var(--card);
+&#x20;   border: 1px solid var(--border);
+&#x20;   border-radius: 12px;
+&#x20;   padding: 20px;
 }
 
 .resume-viewer {
-    display: block;
-    width: 100%;
-    height: 750px;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    background: white;
+&#x20;   display: block;
+&#x20;   width: 100%;
+&#x20;   height: 750px;
+&#x20;   border: 1px solid var(--border);
+&#x20;   border-radius: 8px;
+&#x20;   background: white;
 }
 
 .resume-actions {
-    display: flex;
-    justify-content: center;
-    margin-top: 20px;
-    gap: 15px;
-    flex-wrap: wrap;
+&#x20;   display: flex;
+&#x20;   justify-content: center;
+&#x20;   margin-top: 20px;
+&#x20;   gap: 15px;
+&#x20;   flex-wrap: wrap;
 }
 
-/* =========================
-   EXPERIENCE
-========================= */
+/\* EXPERIENCE \*/
 
 .experience-card {
-    max-width: 750px;
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 25px;
+&#x20;   max-width: 750px;
+&#x20;   background: var(--card);
+&#x20;   border: 1px solid var(--border);
+&#x20;   border-radius: 10px;
+&#x20;   padding: 25px;
 }
 
 .experience-card h3 {
-    color: var(--blue);
-    margin-bottom: 8px;
+&#x20;   color: var(--blue);
+&#x20;   margin-bottom: 8px;
 }
 
 .experience-card p {
-    color: var(--muted);
-    font-size: 14px;
+&#x20;   color: var(--muted);
+&#x20;   font-size: 14px;
 }
 
-/* =========================
-   CERTIFICATIONS
-========================= */
+/\* CERTIFICATIONS \*/
 
 .cert-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 18px;
+&#x20;   display: grid;
+&#x20;   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+&#x20;   gap: 18px;
 }
 
 .cert-card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 22px;
-    transition: 0.3s;
+&#x20;   background: var(--card);
+&#x20;   border: 1px solid var(--border);
+&#x20;   border-radius: 10px;
+&#x20;   padding: 22px;
+&#x20;   transition: 0.3s;
 }
 
-.cert-card:hover {
-    transform: translateY(-5px);
-    border-color: var(--blue);
+.cert-card\:hover {
+&#x20;   transform: translateY(-5px);
+&#x20;   border-color: var(--blue);
 }
 
 .cert-card h3 {
-    font-size: 15px;
-    color: var(--blue);
-    margin-bottom: 8px;
+&#x20;   font-size: 15px;
+&#x20;   color: var(--blue);
+&#x20;   margin-bottom: 8px;
 }
 
 .cert-card p {
-    color: var(--muted);
-    font-size: 13px;
+&#x20;   color: var(--muted);
+&#x20;   font-size: 13px;
 }
 
-/* =========================
-   CONTACT
-========================= */
+/\* CONTACT \*/
 
 .contact-box {
-    background: linear-gradient(135deg, #10273a, #10271d);
-    border: 1px solid #23445b;
-    border-radius: 12px;
-    padding: 45px 25px;
-    text-align: center;
+&#x20;   background: linear-gradient(135deg, #10273a, #10271d);
+&#x20;   border: 1px solid #23445b;
+&#x20;   border-radius: 12px;
+&#x20;   padding: 45px 25px;
+&#x20;   text-align: center;
 }
 
 .contact-box h2 {
-    font-size: 30px;
-    margin-bottom: 15px;
+&#x20;   font-size: 30px;
+&#x20;   margin-bottom: 15px;
 }
 
 .contact-box p {
-    color: var(--muted);
-    margin-bottom: 25px;
+&#x20;   color: var(--muted);
+&#x20;   margin-bottom: 25px;
 }
 
 .social-links {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 15px;
+&#x20;   display: flex;
+&#x20;   justify-content: center;
+&#x20;   flex-wrap: wrap;
+&#x20;   gap: 15px;
 }
 
 .social-links a {
-    border: 1px solid #334155;
-    padding: 10px 20px;
-    border-radius: 6px;
-    color: var(--blue);
-    font-size: 14px;
-    transition: 0.3s;
+&#x20;   border: 1px solid #334155;
+&#x20;   padding: 10px 20px;
+&#x20;   border-radius: 6px;
+&#x20;   color: var(--blue);
+&#x20;   font-size: 14px;
+&#x20;   transition: 0.3s;
 }
 
-.social-links a:hover {
-    background: var(--blue);
-    color: var(--bg);
+.social-links a\:hover {
+&#x20;   background: var(--blue);
+&#x20;   color: var(--bg);
 }
 
-/* =========================
-   FOOTER
-========================= */
+/\* FOOTER \*/
 
 footer {
-    text-align: center;
-    padding: 25px;
-    color: var(--muted);
-    border-top: 1px solid var(--border);
-    font-size: 13px;
+&#x20;   text-align: center;
+&#x20;   padding: 25px;
+&#x20;   color: var(--muted);
+&#x20;   border-top: 1px solid var(--border);
+&#x20;   font-size: 13px;
 }
 
-/* =========================
-   ANIMATIONS
-========================= */
+/\* ANIMATIONS \*/
 
 @keyframes fadeUp {
-    from {
-        opacity: 0;
-        transform: translateY(25px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+&#x20;   from {
+&#x20;       opacity: 0;
+&#x20;       transform: translateY(25px);
+&#x20;   }
+&#x20;   to {
+&#x20;       opacity: 1;
+&#x20;       transform: translateY(0);
+&#x20;   }
 }
 
 @keyframes fadeIn {
-    from {
-        opacity: 0;
-        transform: translateX(25px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateX(0);
-    }
+&#x20;   from {
+&#x20;       opacity: 0;
+&#x20;       transform: translateX(25px);
+&#x20;   }
+&#x20;   to {
+&#x20;       opacity: 1;
+&#x20;       transform: translateX(0);
+&#x20;   }
 }
 
-/* =========================
-   MOBILE RESPONSIVENESS
-========================= */
+/\* RESPONSIVENESS \*/
 
 @media(max-width: 850px) {
+&#x20;   .hero-layout {
+&#x20;       flex-direction: column-reverse;
+&#x20;       text-align: center;
+&#x20;       gap: 30px;
+&#x20;       padding: 120px 0 60px;
+&#x20;   }
 
-    .hero-layout {
-        flex-direction: column-reverse;
-        text-align: center;
-        gap: 30px;
-        padding: 120px 0 60px;
-    }
+&#x20;   .profile-photo {
+&#x20;       width: 250px;
+&#x20;       height: 290px;
+&#x20;   }
 
-    .profile-photo {
-        width: 250px;
-        height: 290px;
-    }
+&#x20;   .buttons {
+&#x20;       justify-content: center;
+&#x20;   }
 
-    .buttons {
-        justify-content: center;
-    }
+&#x20;   nav {
+&#x20;       padding: 15px 0;
+&#x20;       align-items: flex-start;
+&#x20;       flex-direction: column;
+&#x20;       gap: 12px;
+&#x20;   }
 
-    nav {
-        height: auto;
-        min-height: 75px;
-        padding: 15px 0;
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 12px;
-    }
+&#x20;   nav ul {
+&#x20;       gap: 13px;
+&#x20;   }
 
-    nav ul {
-        flex-wrap: wrap;
-        gap: 15px;
-    }
+&#x20;   nav ul a {
+&#x20;       font-size: 11px;
+&#x20;   }
 
-    nav ul a {
-        font-size: 11px;
-    }
+&#x20;   section {
+&#x20;       padding: 75px 0;
+&#x20;   }
 
-    section {
-        padding: 75px 0;
-    }
-
-    .resume-viewer {
-        height: 600px;
-    }
+&#x20;   .resume-viewer {
+&#x20;       height: 600px;
+&#x20;   }
 }
 
 @media(max-width: 480px) {
+&#x20;   .container {
+&#x20;       width: 92%;
+&#x20;   }
 
-    .container {
-        width: 92%;
-    }
+&#x20;   .hero h1 {
+&#x20;       font-size: 40px;
+&#x20;   }
 
-    .hero h1 {
-        font-size: 40px;
-    }
+&#x20;   .buttons {
+&#x20;       flex-direction: column;
+&#x20;       align-items: stretch;
+&#x20;   }
 
-    .buttons {
-        flex-direction: column;
-        align-items: stretch;
-    }
+&#x20;   .btn {
+&#x20;       width: 100%;
+&#x20;   }
 
-    .btn {
-        width: 100%;
-    }
+&#x20;   .section-title {
+&#x20;       font-size: 27px;
+&#x20;   }
 
-    .section-title {
-        font-size: 27px;
-    }
+&#x20;   .resume-container {
+&#x20;       padding: 10px;
+&#x20;   }
 
-    .resume-container {
-        padding: 10px;
-    }
+&#x20;   .resume-viewer {
+&#x20;       height: 500px;
+&#x20;   }
 
-    .resume-viewer {
-        height: 500px;
-    }
+&#x20;   .detection-image {
+&#x20;       height: 170px;
+&#x20;   }
 }
 
 @media(prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-        scroll-behavior: auto !important;
-        animation-duration: 0.01ms !important;
-        transition-duration: 0.01ms !important;
-    }
+&#x20;   \*, \*::before, \*::after {
+&#x20;       scroll-behavior: auto !important;
+&#x20;       animation-duration: 0.01ms !important;
+&#x20;       transition-duration: 0.01ms !important;
+&#x20;   }
 }
+\</style>
 
-</style>
-</head>
+\</head>
 
-<body>
+\<body>
 
-<!-- =========================
-     NAVIGATION
-========================= -->
+\<!-- NAVIGATION -->
 
-<header>
-<div class="container">
-<nav>
+\<header>
+\<div class="container">
+\<nav>
 
-<a href="#home" class="logo">&lt;Sebin /&gt;</a>
+\<a href="#home" class="logo">\<Sebin />\</a>
 
-<ul>
-<li><a href="#home">Home</a></li>
-<li><a href="#about">About</a></li>
-<li><a href="#skills">Skills</a></li>
-<li><a href="#projects">Projects</a></li>
-<li><a href="#resume">Resume</a></li>
-<li><a href="#experience">Experience</a></li>
-<li><a href="#certifications">Certifications</a></li>
-<li><a href="#contact">Contact</a></li>
-</ul>
+\<ul>
+\<li>\<a href="#home">Home\</a>\</li>
+\<li>\<a href="#about">About\</a>\</li>
+\<li>\<a href="#skills">Skills\</a>\</li>
+\<li>\<a href="#projects">Projects\</a>\</li>
+\<li>\<a href="#detections">Detection Evidence\</a>\</li>
+\<li>\<a href="#resume">Resume\</a>\</li>
+\<li>\<a href="#experience">Experience\</a>\</li>
+\<li>\<a href="#certifications">Certifications\</a>\</li>
+\<li>\<a href="#contact">Contact\</a>\</li>
+\</ul>
 
-</nav>
-</div>
-</header>
+\</nav>
+\</div>
+\</header>
 
-<!-- =========================
-     HOME
-========================= -->
+\<!-- HOME -->
 
-<section class="hero" id="home">
-<div class="container">
+\<section class="hero" id="home">
+\<div class="container">
+\<div class="hero-layout">
 
-<div class="hero-layout">
+\<div class="hero-content">
 
-<div class="hero-content">
+\<div class="status">● OPEN TO CYBERSECURITY OPPORTUNITIES\</div>
 
-<div class="status">● OPEN TO CYBERSECURITY OPPORTUNITIES</div>
+\<h1>Hi, I'm \<span>Sebin Sibichen\</span>\</h1>
 
-<h1>Hi, I'm <span>Sebin Sibichen</span></h1>
+\<h2>Junior SOC Analyst | Cybersecurity Analyst\</h2>
 
-<h2>Junior SOC Analyst | Cybersecurity Analyst</h2>
-
-<p>
+\<p>
 MCA graduate with a Professional Diploma in Cybersecurity.
 Interested in SOC operations, SIEM monitoring, threat detection,
 log analysis and incident investigation.
-</p>
+\</p>
 
-<div class="buttons">
+\<div class="buttons">
 
-<a href="#projects" class="btn primary">
-Explore My Projects →
-</a>
+\<a href="#projects" class="btn primary">Explore My Projects →\</a>
 
-<a href="#contact" class="btn secondary">
-Get In Touch
-</a>
+\<a href="#contact" class="btn secondary">Get In Touch\</a>
 
-<a href="#resume" class="btn secondary">
-View Resume ↓
-</a>
+\<a href="#resume" class="btn secondary">View Resume ↓\</a>
 
-<a href="./assets/resume/Sebin_Sibichen-Resume.pdf"
-   class="btn secondary"
-   download>
-Download CV ↓
-</a>
+\<a href="./assets/resume/Sebin_Sibichen-Resume.pdf"
+class="btn secondary" download>Download CV ↓\</a>
 
-</div>
+\</div>
+\</div>
 
-</div>
+\<div class="profile-container">
+\<img src="./assets/images/profile.jpeg"
+alt="Sebin Sibichen - Cybersecurity Analyst"
+class="profile-photo">
+\</div>
 
-<div class="profile-container">
+\</div>
+\</div>
+\</section>
 
-<img src="./assets/images/profile.jpeg"
-     alt="Sebin Sibichen - Cybersecurity Analyst"
-     class="profile-photo">
+\<!-- ABOUT -->
 
-</div>
+\<section id="about">
+\<div class="container">
 
-</div>
-</div>
-</section>
+\<h2 class="section-title">About \<span>Me\</span>\</h2>
 
-<!-- =========================
-     ABOUT
-========================= -->
+\<p class="section-subtitle">Get to know my cybersecurity journey.\</p>
 
-<section id="about">
-<div class="container">
+\<div class="about-content">
 
-<h2 class="section-title">About <span>Me</span></h2>
-
-<p class="section-subtitle">
-Get to know my cybersecurity journey.
-</p>
-
-<div class="about-content">
-
-<p>
+\<p>
 I'm Sebin Sibichen, an MCA graduate from Cochin University
 of Science and Technology (CUSAT), with a Professional Diploma
 in Cybersecurity from SMEC Labs.
-</p>
+\</p>
 
-<p>
+\<p>
 I have practical knowledge of Security Operations Center (SOC)
 activities, SIEM monitoring, security log analysis, Windows
 system administration, and networking.
-</p>
+\</p>
 
-<p>
+\<p>
 I have worked with Splunk, Sysmon, Windows Security Logs,
 and Kali Linux in hands-on cybersecurity lab environments.
 I enjoy investigating suspicious activities, analysing
 security events, and understanding real-world attack techniques.
-</p>
+\</p>
 
-<p>
+\<p>
 My career goal is to develop as a cybersecurity professional,
 continuously improve my technical skills, and contribute
 to protecting organizational systems and networks.
-</p>
+\</p>
 
-</div>
-</div>
-</section>
+\</div>
+\</div>
+\</section>
 
-<!-- =========================
-     SKILLS
-========================= -->
+\<!-- SKILLS -->
 
-<section id="skills">
-<div class="container">
+\<section id="skills">
+\<div class="container">
 
-<h2 class="section-title">Technical <span>Skills</span></h2>
+\<h2 class="section-title">Technical \<span>Skills\</span>\</h2>
 
-<p class="section-subtitle">
-Technologies and areas I work with.
-</p>
+\<p class="section-subtitle">Technologies and areas I work with.\</p>
 
-<div class="skills-grid">
+\<div class="skills-grid">
 
-<div class="skill-card">
-<h3>Security Operations</h3>
-<p>SOC Monitoring, Alert Triage, Threat Detection, Incident Investigation, Threat Hunting.</p>
-</div>
+\<div class="skill-card">
+\<h3>Security Operations\</h3>
+\<p>SOC Monitoring, Alert Triage, Threat Detection, Incident Investigation, Threat Hunting.\</p>
+\</div>
 
-<div class="skill-card">
-<h3>SIEM & Log Analysis</h3>
-<p>Splunk Enterprise, SPL, Windows Security Logs, Sysmon, Event Analysis.</p>
-</div>
+\<div class="skill-card">
+\<h3>SIEM & Log Analysis\</h3>
+\<p>Splunk Enterprise, SPL, Windows Security Logs, Sysmon, Event Analysis.\</p>
+\</div>
 
-<div class="skill-card">
-<h3>Networking</h3>
-<p>TCP/IP, DNS, DHCP, VLAN, NAT, Firewalls, VPN, Wireshark, Nmap.</p>
-</div>
+\<div class="skill-card">
+\<h3>Networking\</h3>
+\<p>TCP/IP, DNS, DHCP, VLAN, NAT, Firewalls, VPN, Wireshark, Nmap.\</p>
+\</div>
 
-<div class="skill-card">
-<h3>Operating Systems</h3>
-<p>Windows Administration, Linux, Kali Linux, Active Directory, Windows Event Viewer.</p>
-</div>
+\<div class="skill-card">
+\<h3>Operating Systems\</h3>
+\<p>Windows Administration, Linux, Kali Linux, Active Directory, Windows Event Viewer.\</p>
+\</div>
 
-<div class="skill-card">
-<h3>Security Concepts</h3>
-<p>MITRE ATT&CK, IOC Analysis, Vulnerability Assessment, Threat Intelligence.</p>
-</div>
+\<div class="skill-card">
+\<h3>Security Concepts\</h3>
+\<p>MITRE ATT&CK, IOC Analysis, Vulnerability Assessment, Threat Intelligence.\</p>
+\</div>
 
-<div class="skill-card">
-<h3>Programming & Tools</h3>
-<p>Python, SQL, PowerShell fundamentals, Git, GitHub.</p>
-</div>
+\<div class="skill-card">
+\<h3>Programming & Tools\</h3>
+\<p>Python, SQL, PowerShell fundamentals, Git, GitHub.\</p>
+\</div>
 
-</div>
-</div>
-</section>
+\</div>
+\</div>
+\</section>
 
-<!-- =========================
-     PROJECTS
-========================= -->
+\<!-- PROJECTS -->
 
-<section id="projects">
-<div class="container">
+\<section id="projects">
+\<div class="container">
 
-<h2 class="section-title">My <span>Projects</span></h2>
+\<h2 class="section-title">My \<span>Projects\</span>\</h2>
 
-<p class="section-subtitle">
-Practical cybersecurity projects and lab environments.
-</p>
+\<p class="section-subtitle">Practical cybersecurity projects and lab environments.\</p>
 
-<div class="projects-grid">
+\<div class="projects-grid">
 
-<div class="project-card">
+\<div class="project-card">
 
-<h3>SOC Threat Detection & Monitoring Lab</h3>
+\<h3>SOC Threat Detection & Monitoring Lab\</h3>
 
-<p>
+\<p>
 Built a home SOC lab using Splunk Enterprise to monitor
 Windows system activities. Configured Splunk Universal
 Forwarder to collect Windows Security Logs and Sysmon
 events. Developed SPL queries to investigate suspicious
 activities, failed logins, and process execution.
-</p>
+\</p>
 
-<div class="tags">
-<span>Splunk</span>
-<span>Sysmon</span>
-<span>Windows 11</span>
-<span>SPL</span>
-</div>
+\<div class="tags">
+\<span>Splunk\</span>
+\<span>Sysmon\</span>
+\<span>Windows 11\</span>
+\<span>SPL\</span>
+\</div>
 
-<a class="project-link"
-href="https://github.com/SebinSibichen/SOC-Detection-Lab"
-target="_blank" rel="noopener noreferrer">
+\<a class="project-link"
+href="[https://github.com/SebinSibichen/SOC-Detection-Lab](https://github.com/SebinSibichen/SOC-Detection-Lab)"
+target="\_blank" rel="noopener noreferrer">
 View Project on GitHub →
-</a>
+\</a>
 
-</div>
+\<a class="project-link" href="#detections">View Detection Evidence ↓\</a>
 
-<div class="project-card">
+\</div>
 
-<h3>SOC Automation Lab</h3>
+\<div class="project-card">
 
-<p>
+\<h3>SOC Automation Lab\</h3>
+
+\<p>
 Planned SOC automation workflow integrating Splunk,
 n8n, VirusTotal, AbuseIPDB, and Jira to automate
 security alert enrichment and incident management.
-</p>
+\</p>
 
-<div class="tags">
-<span>Splunk</span>
-<span>n8n</span>
-<span>VirusTotal</span>
-<span>AbuseIPDB</span>
-<span>Jira</span>
-</div>
+\<div class="tags">
+\<span>Splunk\</span>
+\<span>n8n\</span>
+\<span>VirusTotal\</span>
+\<span>AbuseIPDB\</span>
+\<span>Jira\</span>
+\</div>
 
-<span class="project-link">Status: Planned</span>
+\<span class="project-link">Status: Planned\</span>
 
-</div>
+\</div>
 
-</div>
-</div>
-</section>
+\</div>
+\</div>
+\</section>
 
-<!-- =========================
-     RESUME PREVIEW
-========================= -->
+\<!-- DETECTION EVIDENCE -->
 
-<section id="resume">
-<div class="container">
+\<section id="detections">
+\<div class="container">
 
-<h2 class="section-title">My <span>Resume</span></h2>
+\<h2 class="section-title">SOC Detection \<span>Evidence\</span>\</h2>
 
-<p class="section-subtitle">
-Take a look at my professional resume.
-</p>
+\<p class="section-subtitle">
+Screenshots from my Splunk SOC lab demonstrating Windows log collection,
+Sysmon monitoring and security detection scenarios. Select an image to enlarge it.
+\</p>
 
-<div class="resume-container">
+\<div class="detection-grid">
 
-<iframe
-    src="./assets/resume/Sebin_Sibichen-Resume.pdf"
-    title="Sebin Sibichen Resume"
-    class="resume-viewer">
-</iframe>
+\<div class="detection-card">
+\<img class="detection-image" src="./assets/images/detections/01-Splunk-Security-Logs.png" alt="Splunk Security Logs" loading="lazy">
+\<div class="detection-info">
+\<h3>01. Splunk Security Logs\</h3>
+\<p>Windows Security event collection and monitoring through Splunk.\</p>
+\<div class="detection-hint">Click image to enlarge ↗\</div>
+\</div>
+\</div>
 
-<div class="resume-actions">
+\<div class="detection-card">
+\<img class="detection-image" src="./assets/images/detections/02-Sysmon-EventViewer.png" alt="Sysmon Event Viewer" loading="lazy">
+\<div class="detection-info">
+\<h3>02. Sysmon Event Viewer\</h3>
+\<p>Sysmon telemetry recorded on the Windows lab machine.\</p>
+\<div class="detection-hint">Click image to enlarge ↗\</div>
+\</div>
+\</div>
 
-<a href="./assets/resume/Sebin_Sibichen-Resume.pdf"
-   class="btn primary"
-   download>
+\<div class="detection-card">
+\<img class="detection-image" src="./assets/images/detections/03-Failed-Logons.png" alt="Failed Logons" loading="lazy">
+\<div class="detection-info">
+\<h3>03. Failed Logons\</h3>
+\<p>Analysis of failed authentication events to identify potentially suspicious login activity.\</p>
+\<div class="detection-hint">Click image to enlarge ↗\</div>
+\</div>
+\</div>
+
+\<div class="detection-card">
+\<img class="detection-image" src="./assets/images/detections/04-Suspicious-Port-Detection.png" alt="Suspicious Port Detection" loading="lazy">
+\<div class="detection-info">
+\<h3>04. Suspicious Port Detection\</h3>
+\<p>Monitoring network-related events and investigating connections involving selected ports.\</p>
+\<div class="detection-hint">Click image to enlarge ↗\</div>
+\</div>
+\</div>
+
+\<div class="detection-card">
+\<img class="detection-image" src="./assets/images/detections/05-Process-Creation.png" alt="Process Creation" loading="lazy">
+\<div class="detection-info">
+\<h3>05. Process Creation\</h3>
+\<p>Monitoring process creation events to understand application and command execution activity.\</p>
+\<div class="detection-hint">Click image to enlarge ↗\</div>
+\</div>
+\</div>
+
+\<div class="detection-card">
+\<img class="detection-image" src="./assets/images/detections/06-Credential-Access.png" alt="Credential Access" loading="lazy">
+\<div class="detection-info">
+\<h3>06. Credential Access\</h3>
+\<p>Investigating activity associated with potential credential-access techniques.\</p>
+\<div class="detection-hint">Click image to enlarge ↗\</div>
+\</div>
+\</div>
+
+\<div class="detection-card">
+\<img class="detection-image" src="./assets/images/detections/07-Registry-Persistence.png" alt="Registry Persistence" loading="lazy">
+\<div class="detection-info">
+\<h3>07. Registry Persistence\</h3>
+\<p>Monitoring registry-related activity that may indicate persistence mechanisms.\</p>
+\<div class="detection-hint">Click image to enlarge ↗\</div>
+\</div>
+\</div>
+
+\<div class="detection-card">
+\<img class="detection-image" src="./assets/images/detections/08-Encoded-PowerShell.png" alt="Encoded PowerShell" loading="lazy">
+\<div class="detection-info">
+\<h3>08. Encoded PowerShell\</h3>
+\<p>Investigating encoded PowerShell command execution and potentially suspicious command-line activity.\</p>
+\<div class="detection-hint">Click image to enlarge ↗\</div>
+\</div>
+\</div>
+
+\<div class="detection-card">
+\<img class="detection-image" src="./assets/images/detections/09-Remote-Desktop-Detection.png" alt="Remote Desktop Detection" loading="lazy">
+\<div class="detection-info">
+\<h3>09. Remote Desktop Detection\</h3>
+\<p>Monitoring Remote Desktop-related authentication and connection activity.\</p>
+\<div class="detection-hint">Click image to enlarge ↗\</div>
+\</div>
+\</div>
+
+\<div class="detection-card">
+\<img class="detection-image" src="./assets/images/detections/10-Scheduled-Tasks.png" alt="Scheduled Tasks" loading="lazy">
+\<div class="detection-info">
+\<h3>10. Scheduled Tasks\</h3>
+\<p>Investigating scheduled task creation and activity that could be associated with persistence.\</p>
+\<div class="detection-hint">Click image to enlarge ↗\</div>
+\</div>
+\</div>
+
+\<div class="detection-card">
+\<img class="detection-image" src="./assets/images/detections/11-Living-Off-The-Land.png" alt="Living Off The Land" loading="lazy">
+\<div class="detection-info">
+\<h3>11. Living Off The Land\</h3>
+\<p>Examining the use of legitimate system utilities in potentially suspicious activity.\</p>
+\<div class="detection-hint">Click image to enlarge ↗\</div>
+\</div>
+\</div>
+
+\<div class="detection-card">
+\<img class="detection-image" src="./assets/images/detections/12-Services-Creation.png" alt="Services Creation" loading="lazy">
+\<div class="detection-info">
+\<h3>12. Services Creation\</h3>
+\<p>Monitoring Windows service creation events and investigating newly registered services.\</p>
+\<div class="detection-hint">Click image to enlarge ↗\</div>
+\</div>
+\</div>
+
+\<div class="detection-card">
+\<img class="detection-image" src="./assets/images/detections/13-Suspicious-Parent-Child-Process.png" alt="Suspicious Parent Child Process" loading="lazy">
+\<div class="detection-info">
+\<h3>13. Suspicious Parent-Child Process\</h3>
+\<p>Investigating unusual parent-child process relationships to identify potentially suspicious execution chains.\</p>
+\<div class="detection-hint">Click image to enlarge ↗\</div>
+\</div>
+\</div>
+
+\<div class="detection-card">
+\<img class="detection-image" src="./assets/images/detections/14-PowerShell-Activity.png" alt="PowerShell Activity" loading="lazy">
+\<div class="detection-info">
+\<h3>14. PowerShell Activity\</h3>
+\<p>Monitoring PowerShell execution and analysing available command and script activity logs.\</p>
+\<div class="detection-hint">Click image to enlarge ↗\</div>
+\</div>
+\</div>
+
+\</div>
+
+\<div style="text-align\:center; margin-top:40px;">
+\<a href="[https://github.com/SebinSibichen/SOC-Detection-Lab](https://github.com/SebinSibichen/SOC-Detection-Lab)"
+class="btn primary" target="\_blank" rel="noopener noreferrer">
+Explore Complete SOC Lab on GitHub →
+\</a>
+\</div>
+
+\</div>
+\</section>
+
+\<!-- IMAGE LIGHTBOX -->
+
+\<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded detection screenshot">
+\<button class="lightbox-close" id="lightboxClose" aria-label="Close image">\&times;\</button>
+\<img id="lightboxImage" src="" alt="Expanded SOC detection screenshot">
+\</div>
+
+\<!-- RESUME -->
+
+\<section id="resume">
+\<div class="container">
+
+\<h2 class="section-title">My \<span>Resume\</span>\</h2>
+
+\<p class="section-subtitle">Take a look at my professional resume.\</p>
+
+\<div class="resume-container">
+
+\<iframe
+src="./assets/resume/Sebin_Sibichen-Resume.pdf"
+title="Sebin Sibichen Resume"
+class="resume-viewer">
+\</iframe>
+
+\<div class="resume-actions">
+
+\<a href="./assets/resume/Sebin_Sibichen-Resume.pdf"
+class="btn primary" download>
 Download My Resume ↓
-</a>
+\</a>
 
-<a href="./assets/resume/Sebin_Sibichen-Resume.pdf"
-   class="btn secondary"
-   target="_blank"
-   rel="noopener noreferrer">
+\<a href="./assets/resume/Sebin_Sibichen-Resume.pdf"
+class="btn secondary" target="\_blank" rel="noopener noreferrer">
 Open Resume in New Tab ↗
-</a>
+\</a>
 
-</div>
+\</div>
+\</div>
+\</div>
+\</section>
 
-</div>
-</div>
-</section>
+\<!-- EXPERIENCE -->
 
-<!-- =========================
-     EXPERIENCE
-========================= -->
+\<section id="experience">
+\<div class="container">
 
-<section id="experience">
-<div class="container">
+\<h2 class="section-title">Professional \<span>Experience\</span>\</h2>
 
-<h2 class="section-title">Professional <span>Experience</span></h2>
+\<p class="section-subtitle">My practical learning and experience.\</p>
 
-<p class="section-subtitle">
-My practical learning and experience.
-</p>
+\<div class="experience-card">
 
-<div class="experience-card">
+\<h3>Cybersecurity / SOC Intern\</h3>
 
-<h3>Cybersecurity / SOC Intern</h3>
+\<p>\<strong>SMEC Technologies\</strong>\</p>
 
-<p><strong>SMEC Technologies</strong></p>
+\<p>February 2026 – October 2026\</p>
 
-<p>February 2026 – October 2026</p>
-
-<p>
+\<p>
 Cybersecurity internship experience involving technical
 learning, SOC concepts, security monitoring, and
 hands-on cybersecurity lab activities.
-</p>
+\</p>
 
-</div>
-</div>
-</section>
+\</div>
+\</div>
+\</section>
 
-<!-- =========================
-     CERTIFICATIONS
-========================= -->
+\<!-- CERTIFICATIONS -->
 
-<section id="certifications">
-<div class="container">
+\<section id="certifications">
+\<div class="container">
 
-<h2 class="section-title">My <span>Certifications</span></h2>
+\<h2 class="section-title">My \<span>Certifications\</span>\</h2>
 
-<p class="section-subtitle">
-Professional training and technical qualifications.
-</p>
+\<p class="section-subtitle">Professional training and technical qualifications.\</p>
 
-<div class="cert-grid">
+\<div class="cert-grid">
 
-<div class="cert-card">
-<h3>Professional Diploma in Cybersecurity</h3>
-<p>SMEC Labs</p>
-</div>
+\<div class="cert-card">
+\<h3>Professional Diploma in Cybersecurity\</h3>
+\<p>SMEC Labs\</p>
+\</div>
 
-<div class="cert-card">
-<h3>Red Hat Certified System Administrator</h3>
-<p>RHCSA</p>
-</div>
+\<div class="cert-card">
+\<h3>Red Hat Certified System Administrator\</h3>
+\<p>RHCSA\</p>
+\</div>
 
-<div class="cert-card">
-<h3>Microsoft Azure Administrator</h3>
-<p>Microsoft Certification</p>
-</div>
+\<div class="cert-card"> \<h3>Microsoft Azure Administrator\</h3> \<p>Microsoft Certification\</p> \</div>
 
-<div class="cert-card">
-<h3>CompTIA A+</h3>
-<p>Technical Certification</p>
-</div>
+\<div class="cert-card"> \<h3>CompTIA A+\</h3> \<p>Technical Certification\</p> \</div>
 
-<div class="cert-card">
-<h3>CompTIA Network+</h3>
-<p>Networking Certification</p>
-</div>
+\<div class="cert-card"> \<h3>CompTIA Network+\</h3> \<p>Networking Certification\</p> \</div>
 
-<div class="cert-card">
-<h3>Cisco CCNA</h3>
-<p>Networking Certification</p>
-</div>
+\<div class="cert-card">
+\<h3>Cisco CCNA\</h3>
+\<p>Networking Certification\</p>
+\</div>
 
-<div class="cert-card">
-<h3>Cisco CCNP</h3>
-<p>Advanced Networking Certification</p>
-</div>
+\<div class="cert-card">
+\<h3>Cisco CCNP\</h3>
+\<p>Advanced Networking Certification\</p>
+\</div>
 
-</div>
-</div>
-</section>
+\</div>
+\</div>
+\</section>
 
-<!-- =========================
-     CONTACT
-========================= -->
+\<!-- CONTACT -->
 
-<section id="contact">
-<div class="container">
+\<section id="contact">
+\<div class="container">
 
-<div class="contact-box">
+\<div class="contact-box">
 
-<h2>Let's Connect!</h2>
+\<h2>Let's Connect!\</h2>
 
-<p>
+\<p>
 Interested in cybersecurity, SOC operations,
 and new opportunities. Feel free to connect with me.
-</p>
+\</p>
 
-<div class="social-links">
+\<div class="social-links">
 
-<a href="https://github.com/SebinSibichen"
-target="_blank" rel="noopener noreferrer">
-GitHub
-</a>
+\<a href="[https://github.com/SebinSibichen](https://github.com/SebinSibichen)"
+target="\_blank" rel="noopener noreferrer">GitHub\</a>
 
-<a href="https://www.linkedin.com/in/sebinsibichen/"
-target="_blank" rel="noopener noreferrer">
-LinkedIn
-</a>
+\<a href="[https://www.linkedin.com/in/sebinsibichen/](https://www.linkedin.com/in/sebinsibichen/)"
+target="\_blank" rel="noopener noreferrer">LinkedIn\</a>
 
-</div>
+\</div>
 
-</div>
-</div>
-</section>
+\</div>
+\</div>
+\</section>
 
-<!-- =========================
-     FOOTER
-========================= -->
+\<!-- FOOTER -->
 
-<footer>
+\<footer>
+\<p>© 2026 Sebin Sibichen | Cybersecurity Portfolio\</p>
+\<p>Designed with passion for Cybersecurity.\</p>
+\</footer>
 
-<p>© 2026 Sebin Sibichen | Cybersecurity Portfolio</p>
+\<script>
+/\* DETECTION IMAGE LIGHTBOX \*/
 
-<p>Designed with passion for Cybersecurity.</p>
+const lightbox = document.getElementById("lightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+const lightboxClose = document.getElementById("lightboxClose");
 
-</footer>
+document.querySelectorAll(".detection-image").forEach(function(image) {
+&#x20;   image.addEventListener("click", function() {
+&#x20;       lightboxImage.src = this.src;
+&#x20;       lightboxImage.alt = this.alt;
+&#x20;       lightbox.classList.add("active");
+&#x20;   });
+});
 
-</body>
-</html>
+function closeLightbox() {
+&#x20;   lightbox.classList.remove("active");
+&#x20;   lightboxImage.src = "";
+}
+
+lightboxClose.addEventListener("click", closeLightbox);
+
+lightbox.addEventListener("click", function(event) {
+&#x20;   if (event.target === lightbox) {
+&#x20;       closeLightbox();
+&#x20;   }
+});
+
+document.addEventListener("keydown", function(event) {
+&#x20;   if (event.key === "Escape") {
+&#x20;       closeLightbox();
+&#x20;   }
+});
+\</script>
+
+\</body>
+\</html>
