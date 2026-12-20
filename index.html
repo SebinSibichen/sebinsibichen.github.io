@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <meta name="description" content="Sebin Sibichen - Junior SOC Analyst and Cybersecurity Professional. Explore my cybersecurity projects, technical skills and experience.">
+
+<meta name="theme-color" content="#080d14">
 
 <title>Sebin Sibichen | Cybersecurity Portfolio</title>
 
@@ -197,6 +198,9 @@ nav ul a:hover {
 }
 
 .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     padding: 12px 23px;
     border-radius: 6px;
     font-weight: 600;
@@ -528,6 +532,30 @@ footer {
     }
 }
 
+@media(max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .section-title {
+        font-size: 27px;
+    }
+}
+
 @media(prefers-reduced-motion: reduce) {
     *, *::before, *::after {
         scroll-behavior: auto !important;
@@ -541,7 +569,9 @@ footer {
 
 <body>
 
-<!-- NAVIGATION -->
+<!-- =========================
+     NAVIGATION
+========================= -->
 
 <header>
 <div class="container">
@@ -563,7 +593,9 @@ footer {
 </div>
 </header>
 
-<!-- HOME -->
+<!-- =========================
+     HOME
+========================= -->
 
 <section class="hero" id="home">
 <div class="container">
@@ -585,8 +617,28 @@ log analysis and incident investigation.
 </p>
 
 <div class="buttons">
-<a href="#projects" class="btn primary">Explore My Projects →</a>
-<a href="#contact" class="btn secondary">Get In Touch</a>
+
+<a href="#projects" class="btn primary">
+Explore My Projects →
+</a>
+
+<a href="#contact" class="btn secondary">
+Get In Touch
+</a>
+
+<a href="assets/resume/Sebin-Sibichen-Resume.pdf"
+   class="btn secondary"
+   target="_blank"
+   rel="noopener noreferrer">
+View Resume ↓
+</a>
+
+<a href="assets/resume/Sebin-Sibichen-Resume.pdf"
+   class="btn secondary"
+   download>
+Download CV ↓
+</a>
+
 </div>
 
 </div>
@@ -603,14 +655,18 @@ log analysis and incident investigation.
 </div>
 </section>
 
-<!-- ABOUT -->
+<!-- =========================
+     ABOUT
+========================= -->
 
 <section id="about">
 <div class="container">
 
 <h2 class="section-title">About <span>Me</span></h2>
 
-<p class="section-subtitle">Get to know my cybersecurity journey.</p>
+<p class="section-subtitle">
+Get to know my cybersecurity journey.
+</p>
 
 <div class="about-content">
 
@@ -643,14 +699,18 @@ to protecting organizational systems and networks.
 </div>
 </section>
 
-<!-- SKILLS -->
+<!-- =========================
+     SKILLS
+========================= -->
 
 <section id="skills">
 <div class="container">
 
 <h2 class="section-title">Technical <span>Skills</span></h2>
 
-<p class="section-subtitle">Technologies and areas I work with.</p>
+<p class="section-subtitle">
+Technologies and areas I work with.
+</p>
 
 <div class="skills-grid">
 
@@ -688,14 +748,18 @@ to protecting organizational systems and networks.
 </div>
 </section>
 
-<!-- PROJECTS -->
+<!-- =========================
+     PROJECTS
+========================= -->
 
 <section id="projects">
 <div class="container">
 
 <h2 class="section-title">My <span>Projects</span></h2>
 
-<p class="section-subtitle">Practical cybersecurity projects and lab environments.</p>
+<p class="section-subtitle">
+Practical cybersecurity projects and lab environments.
+</p>
 
 <div class="projects-grid">
 
@@ -744,7 +808,7 @@ security alert enrichment and incident management.
 <span>Jira</span>
 </div>
 
-<span class="project-link">Status: Planned / In Progress</span>
+<span class="project-link">Status: Planned</span>
 
 </div>
 
@@ -752,14 +816,18 @@ security alert enrichment and incident management.
 </div>
 </section>
 
-<!-- EXPERIENCE -->
+<!-- =========================
+     EXPERIENCE
+========================= -->
 
 <section id="experience">
 <div class="container">
 
 <h2 class="section-title">Professional <span>Experience</span></h2>
 
-<p class="section-subtitle">My practical learning and experience.</p>
+<p class="section-subtitle">
+My practical learning and experience.
+</p>
 
 <div class="experience-card">
 
@@ -779,14 +847,18 @@ hands-on cybersecurity lab activities.
 </div>
 </section>
 
-<!-- CERTIFICATIONS -->
+<!-- =========================
+     CERTIFICATIONS
+========================= -->
 
 <section id="certifications">
 <div class="container">
 
 <h2 class="section-title">My <span>Certifications</span></h2>
 
-<p class="section-subtitle">Professional training and technical qualifications.</p>
+<p class="section-subtitle">
+Professional training and technical qualifications.
+</p>
 
 <div class="cert-grid">
 
@@ -829,7 +901,9 @@ hands-on cybersecurity lab activities.
 </div>
 </section>
 
-<!-- CONTACT -->
+<!-- =========================
+     CONTACT
+========================= -->
 
 <section id="contact">
 <div class="container">
@@ -846,10 +920,14 @@ and new opportunities. Feel free to connect with me.
 <div class="social-links">
 
 <a href="https://github.com/SebinSibichen"
-target="_blank" rel="noopener noreferrer">GitHub</a>
+target="_blank" rel="noopener noreferrer">
+GitHub
+</a>
 
 <a href="https://www.linkedin.com/in/sebinsibichen/"
-target="_blank" rel="noopener noreferrer">LinkedIn</a>
+target="_blank" rel="noopener noreferrer">
+LinkedIn
+</a>
 
 </div>
 
@@ -857,7 +935,9 @@ target="_blank" rel="noopener noreferrer">LinkedIn</a>
 </div>
 </section>
 
-<!-- FOOTER -->
+<!-- =========================
+     FOOTER
+========================= -->
 
 <footer>
 
@@ -869,4 +949,3 @@ target="_blank" rel="noopener noreferrer">LinkedIn</a>
 
 </body>
 </html>
-```
