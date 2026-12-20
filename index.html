@@ -6,625 +6,118 @@
 <meta name="description" content="Sebin Sibichen - Junior SOC Analyst and Cybersecurity Professional. Explore my cybersecurity projects, technical skills and experience.">
 <meta name="theme-color" content="#080d14">
 <title>Sebin Sibichen | Cybersecurity Portfolio</title>
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 
 <style>
-:root{
-    --bg:#080d14;
-    --card:#101923;
-    --blue:#38bdf8;
-    --green:#4ade80;
-    --text:#e5edf5;
-    --muted:#94a3b8;
-    --border:#1e293b
-}
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    scroll-behavior:smooth
-}
-
-body{
-    background:var(--bg);
-    color:var(--text);
-    font-family:Inter,sans-serif;
-    line-height:1.7
-}
-
-a{
-    text-decoration:none;
-    color:inherit
-}
-
-.container{
-    width:88%;
-    max-width:1150px;
-    margin:auto
-}
-
-section{
-    padding:100px 0
-}
-
-header{
-    position:fixed;
-    top:0;
-    width:100%;
-    z-index:1000;
-    background:rgba(8,13,20,.95);
-    backdrop-filter:blur(15px);
-    border-bottom:1px solid var(--border)
-}
-
-nav{
-    min-height:75px;
-    display:flex;
-    justify-content:space-between;
-    align-items:center
-}
-
-.logo{
-    font-family:"Space Mono",monospace;
-    font-size:21px;
-    font-weight:bold;
-    color:var(--blue)
-}
-
-nav ul{
-    display:flex;
-    list-style:none;
-    gap:20px;
-    flex-wrap:wrap
-}
-
-nav ul a{
-    font-size:12px;
-    color:var(--muted);
-    transition:.3s
-}
-
-nav ul a:hover{
-    color:var(--green)
-}
-
-.hero{
-    min-height:100vh;
-    display:flex;
-    align-items:center;
-    overflow:hidden;
-    background:
-    radial-gradient(circle at 80% 40%,#12334a 0%,transparent 35%),
-    radial-gradient(circle at 15% 80%,#102c25 0%,transparent 30%)
-}
-
-.hero-layout{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:55px
-}
-
-.hero-content{
-    max-width:650px;
-    padding-top:70px;
-    animation:fadeUp 1s ease
-}
-
-.status{
-    display:inline-block;
-    border:1px solid #245c42;
-    background:#10271d;
-    color:var(--green);
-    padding:7px 15px;
-    border-radius:30px;
-    font-size:11px;
-    font-family:"Space Mono",monospace;
-    margin-bottom:25px
-}
-
-.hero h1{
-    font-size:clamp(42px,6vw,70px);
-    line-height:1.15;
-    margin-bottom:18px
-}
-
-.hero h1 span{
-    color:var(--blue)
-}
-
-.hero h2{
-    font-size:clamp(18px,3vw,24px);
-    color:var(--green);
-    margin-bottom:20px
-}
-
-.hero p{
-    max-width:620px;
-    color:var(--muted);
-    font-size:15px;
-    margin-bottom:30px
-}
-
-.profile-container{
-    animation:fadeIn 1.3s ease;
-    flex-shrink:0
-}
-
-.profile-photo{
-    width:330px;
-    height:390px;
-    object-fit:cover;
-    object-position:center;
-    border-radius:18px;
-    border:2px solid var(--blue);
-    box-shadow:0 0 35px #38bdf833;
-    transition:.4s
-}
-
-.profile-photo:hover{
-    transform:translateY(-7px);
-    box-shadow:0 0 45px #4ade8055
-}
-
-.buttons{
-    display:flex;
-    flex-wrap:wrap;
-    gap:15px
-}
-
-.btn{
-    display:inline-flex;
-    align-items:center;
-    justify-content:center;
-    padding:12px 23px;
-    border-radius:6px;
-    font-weight:600;
-    font-size:14px;
-    transition:.3s
-}
-
-.primary{
-    background:var(--blue);
-    color:#06111b
-}
-
-.secondary{
-    border:1px solid var(--blue);
-    color:var(--blue)
-}
-
-.btn:hover{
-    transform:translateY(-4px);
-    box-shadow:0 5px 25px #38bdf833
-}
-
-.section-title{
-    font-size:32px;
-    margin-bottom:12px
-}
-
-.section-title span{
-    color:var(--blue)
-}
-
-.section-subtitle{
-    color:var(--muted);
-    margin-bottom:40px
-}
-
-.about-content{
-    max-width:850px;
-    color:var(--muted);
-    font-size:15px
-}
-
-.about-content p{
-    margin-bottom:18px
-}
-
-/* SKILLS */
-
-.skills-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-    gap:20px
-}
-
-.skill-card,
-.project-card,
-.detection-card,
-.experience-card,
-.cert-card{
-    background:var(--card);
-    border:1px solid var(--border);
-    border-radius:10px;
-    transition:.3s
-}
-
-.skill-card{
-    padding:25px
-}
-
-.skill-card:hover,
-.project-card:hover,
-.detection-card:hover,
-.cert-card:hover{
-    transform:translateY(-6px);
-    border-color:var(--blue)
-}
-
-.skill-card h3{
-    color:var(--green);
-    margin-bottom:15px;
-    font-size:17px
-}
-
-.skill-card p,
-.project-card p,
-.detection-info p,
-.experience-card p,
-.cert-card p{
-    color:var(--muted);
-    font-size:14px
-}
-
-/* PROJECTS */
-
-.projects-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-    gap:25px
-}
-
-.project-card{
-    padding:25px;
-    display:flex;
-    flex-direction:column
-}
-
-.project-card h3{
-    color:var(--blue);
-    margin-bottom:12px
-}
-
-.project-card p{
-    margin-bottom:18px
-}
-
-.tags{
-    display:flex;
-    flex-wrap:wrap;
-    gap:8px;
-    margin-bottom:20px
-}
-
-.tags span{
-    font-family:"Space Mono",monospace;
-    font-size:11px;
-    padding:5px 9px;
-    border-radius:4px;
-    background:#172b3c;
-    color:var(--blue)
-}
-
-.project-link{
-    color:var(--green);
-    font-size:13px;
-    font-weight:600;
-    margin-top:auto;
-    display:block
-}
-
-/* DETECTION EVIDENCE */
-
-#detections{
-    background:#0a111b
-}
-
-.detection-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-    gap:22px
-}
-
-.detection-card{
-    overflow:hidden
-}
-
-.detection-card:hover{
-    box-shadow:0 8px 25px #00000055
-}
-
-.detection-image{
-    width:100%;
-    height:190px;
-    object-fit:cover;
-    display:block;
-    cursor:zoom-in;
-    background:#17212d;
-    border-bottom:1px solid var(--border)
-}
-
-.detection-info{
-    padding:19px
-}
-
-.detection-info h3{
-    color:var(--blue);
-    font-size:16px;
-    margin-bottom:9px
-}
-
-.detection-hint{
-    color:var(--green);
-    font-size:12px;
-    margin-top:12px;
-    font-family:"Space Mono",monospace
-}
-
-/* IMAGE LIGHTBOX */
-
-.lightbox{
-    display:none;
-    position:fixed;
-    z-index:2000;
-    inset:0;
-    background:rgba(0,0,0,.94);
-    padding:55px 20px 25px;
-    align-items:center;
-    justify-content:center
-}
-
-.lightbox.active{
-    display:flex
-}
-
-.lightbox img{
-    max-width:95%;
-    max-height:85vh;
-    object-fit:contain;
-    border:1px solid var(--blue);
-    border-radius:8px
-}
-
-.lightbox-close{
-    position:absolute;
-    top:15px;
-    right:25px;
-    color:white;
-    font-size:35px;
-    cursor:pointer;
-    background:none;
-    border:none
-}
-
-/* EXPERIENCE */
-
-.experience-card{
-    max-width:750px;
-    padding:25px
-}
-
-.experience-card h3{
-    color:var(--blue);
-    margin-bottom:8px
-}
-
-.experience-card .certificate-btn{
-    display:inline-flex;
-    align-items:center;
-    justify-content:center;
-    margin-top:20px;
-    padding:10px 20px;
-    border:1px solid var(--blue);
-    border-radius:6px;
-    color:var(--blue);
-    font-size:13px;
-    font-weight:600;
-    transition:.3s
-}
-
-.experience-card .certificate-btn:hover{
-    background:var(--blue);
-    color:var(--bg);
-    transform:translateY(-3px);
-    box-shadow:0 5px 20px #38bdf833
-}
-
-/* CERTIFICATIONS */
-
-.cert-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-    gap:18px
-}
-
-.cert-card{
-    padding:22px
-}
-
-.cert-card:hover{
-    transform:translateY(-5px)
-}
-
-.cert-card h3{
-    font-size:15px;
-    color:var(--blue);
-    margin-bottom:8px
-}
-
-/* CONTACT */
-
-.contact-box{
-    background:linear-gradient(135deg,#10273a,#10271d);
-    border:1px solid #23445b;
-    border-radius:12px;
-    padding:45px 25px;
-    text-align:center
-}
-
-.contact-box h2{
-    font-size:30px;
-    margin-bottom:15px
-}
-
-.contact-box p{
-    color:var(--muted);
-    margin-bottom:25px
-}
-
-.social-links{
-    display:flex;
-    justify-content:center;
-    flex-wrap:wrap;
-    gap:15px
-}
-
-.social-links a{
-    border:1px solid #334155;
-    padding:10px 20px;
-    border-radius:6px;
-    color:var(--blue);
-    font-size:14px;
-    transition:.3s
-}
-
-.social-links a:hover{
-    background:var(--blue);
-    color:var(--bg)
-}
-
-/* FOOTER */
-
-footer{
-    text-align:center;
-    padding:25px;
-    color:var(--muted);
-    border-top:1px solid var(--border);
-    font-size:13px
-}
-
-/* ANIMATIONS */
-
-@keyframes fadeUp{
-    from{
-        opacity:0;
-        transform:translateY(25px)
-    }
-    to{
-        opacity:1;
-        transform:translateY(0)
-    }
-}
-
-@keyframes fadeIn{
-    from{
-        opacity:0;
-        transform:translateX(25px)
-    }
-    to{
-        opacity:1;
-        transform:translateX(0)
-    }
-}
-
-/* RESPONSIVE DESIGN */
-
+:root{--bg:#080d14;--card:#101923;--blue:#38bdf8;--green:#4ade80;--text:#e5edf5;--muted:#94a3b8;--border:#1e293b}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,sans-serif;line-height:1.7}
+a{text-decoration:none;color:inherit}
+.container{width:88%;max-width:1150px;margin:auto}
+section{padding:100px 0}
+header{position:fixed;top:0;width:100%;z-index:1000;background:rgba(8,13,20,.95);backdrop-filter:blur(15px);border-bottom:1px solid var(--border)}
+nav{min-height:75px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:"Space Mono",monospace;font-size:21px;font-weight:bold;color:var(--blue)}
+nav ul{display:flex;list-style:none;gap:20px;flex-wrap:wrap}
+nav ul a{font-size:12px;color:var(--muted);transition:.3s}
+nav ul a:hover{color:var(--green)}
+.hero{min-height:100vh;display:flex;align-items:center;overflow:hidden;background:radial-gradient(circle at 80% 40%,#12334a 0%,transparent 35%),radial-gradient(circle at 15% 80%,#102c25 0%,transparent 30%)}
+.hero-layout{display:flex;align-items:center;justify-content:space-between;gap:55px}
+.hero-content{max-width:650px;padding-top:70px;animation:fadeUp 1s ease}
+.status{display:inline-block;border:1px solid #245c42;background:#10271d;color:var(--green);padding:7px 15px;border-radius:30px;font-size:11px;font-family:"Space Mono",monospace;margin-bottom:25px}
+.hero h1{font-size:clamp(42px,6vw,70px);line-height:1.15;margin-bottom:18px}
+.hero h1 span{color:var(--blue)}
+.hero h2{font-size:clamp(18px,3vw,24px);color:var(--green);margin-bottom:20px}
+.hero p{max-width:620px;color:var(--muted);font-size:15px;margin-bottom:30px}
+.profile-container{animation:fadeIn 1.3s ease;flex-shrink:0}
+.profile-photo{width:330px;height:390px;object-fit:cover;object-position:center;border-radius:18px;border:2px solid var(--blue);box-shadow:0 0 35px #38bdf833;transition:.4s}
+.profile-photo:hover{transform:translateY(-7px);box-shadow:0 0 45px #4ade8055}
+.buttons{display:flex;flex-wrap:wrap;gap:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 23px;border-radius:6px;font-weight:600;font-size:14px;transition:.3s}
+.primary{background:var(--blue);color:#06111b}
+.secondary{border:1px solid var(--blue);color:var(--blue)}
+.btn:hover{transform:translateY(-4px);box-shadow:0 5px 25px #38bdf833}
+.section-title{font-size:32px;margin-bottom:12px}
+.section-title span{color:var(--blue)}
+.section-subtitle{color:var(--muted);margin-bottom:40px}
+.about-content{max-width:850px;color:var(--muted);font-size:15px}
+.about-content p{margin-bottom:18px}
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.skill-card,.project-card,.detection-card,.experience-card,.cert-card{background:var(--card);border:1px solid var(--border);border-radius:10px;transition:.3s}
+.skill-card{padding:25px}
+.skill-card:hover,.project-card:hover,.detection-card:hover,.cert-card:hover{transform:translateY(-6px);border-color:var(--blue)}
+.skill-card h3{color:var(--green);margin-bottom:15px;font-size:17px}
+.skill-card p,.project-card p,.detection-info p,.experience-card p,.cert-card p{color:var(--muted);font-size:14px}
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px}
+.project-card{padding:25px;display:flex;flex-direction:column}
+.project-card h3{color:var(--blue);margin-bottom:12px}
+.project-card p{margin-bottom:18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tags span{font-family:"Space Mono",monospace;font-size:11px;padding:5px 9px;border-radius:4px;background:#172b3c;color:var(--blue)}
+.project-link{color:var(--green);font-size:13px;font-weight:600;margin-top:auto;display:block}
+#detections{background:#0a111b}
+.detection-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.detection-card{overflow:hidden}
+.detection-card:hover{box-shadow:0 8px 25px #00000055}
+.detection-image{width:100%;height:190px;object-fit:cover;display:block;cursor:zoom-in;background:#17212d;border-bottom:1px solid var(--border)}
+.detection-info{padding:19px}
+.detection-info h3{color:var(--blue);font-size:16px;margin-bottom:9px}
+.detection-hint{color:var(--green);font-size:12px;margin-top:12px;font-family:"Space Mono",monospace}
+.lightbox{display:none;position:fixed;z-index:2000;inset:0;background:rgba(0,0,0,.94);padding:55px 20px 25px;align-items:center;justify-content:center}
+.lightbox.active{display:flex}
+.lightbox img{max-width:95%;max-height:85vh;object-fit:contain;border:1px solid var(--blue);border-radius:8px}
+.lightbox-close{position:absolute;top:15px;right:25px;color:white;font-size:35px;cursor:pointer;background:none;border:none}
+.experience-card{max-width:750px;padding:25px}
+.experience-card h3{color:var(--blue);margin-bottom:8px}
+.experience-card .certificate-btn{display:inline-flex;align-items:center;justify-content:center;margin-top:20px;padding:10px 20px;border:1px solid var(--blue);border-radius:6px;color:var(--blue);font-size:13px;font-weight:600;transition:.3s}
+.experience-card .certificate-btn:hover{background:var(--blue);color:var(--bg);transform:translateY(-3px);box-shadow:0 5px 20px #38bdf833}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.cert-card{padding:22px;display:flex;flex-direction:column;align-items:flex-start}
+.cert-card:hover{transform:translateY(-5px);border-color:var(--blue)}
+.cert-card h3{font-size:15px;color:var(--blue);margin-bottom:8px}
+.cert-card p{margin-bottom:16px}
+.cert-card .certificate-btn{display:inline-flex;align-items:center;justify-content:center;margin-top:auto;padding:9px 16px;border:1px solid var(--blue);border-radius:6px;color:var(--blue);font-size:12px;font-weight:600;transition:.3s}
+.cert-card .certificate-btn:hover{background:var(--blue);color:var(--bg);transform:translateY(-3px);box-shadow:0 5px 20px #38bdf833}
+.cert-category{grid-column:1/-1;color:var(--green);font-size:18px;margin:15px 0 0;padding-bottom:8px;border-bottom:1px solid var(--border)}
+.contact-box{background:linear-gradient(135deg,#10273a,#10271d);border:1px solid #23445b;border-radius:12px;padding:45px 25px;text-align:center}
+.contact-box h2{font-size:30px;margin-bottom:15px}
+.contact-box p{color:var(--muted);margin-bottom:25px}
+.social-links{display:flex;justify-content:center;flex-wrap:wrap;gap:15px}
+.social-links a{border:1px solid #334155;padding:10px 20px;border-radius:6px;color:var(--blue);font-size:14px;transition:.3s}
+.social-links a:hover{background:var(--blue);color:var(--bg)}
+footer{text-align:center;padding:25px;color:var(--muted);border-top:1px solid var(--border);font-size:13px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0;transform:translateX(25px)}to{opacity:1;transform:translateX(0)}}
 @media(max-width:850px){
-
-    .hero-layout{
-        flex-direction:column-reverse;
-        text-align:center;
-        gap:30px;
-        padding:120px 0 60px
-    }
-
-    .profile-photo{
-        width:250px;
-        height:290px
-    }
-
-    .buttons{
-        justify-content:center
-    }
-
-    nav{
-        padding:15px 0;
-        align-items:flex-start;
-        flex-direction:column;
-        gap:12px
-    }
-
-    nav ul{
-        gap:13px
-    }
-
-    nav ul a{
-        font-size:11px
-    }
-
-    section{
-        padding:75px 0
-    }
+.hero-layout{flex-direction:column-reverse;text-align:center;gap:30px;padding:120px 0 60px}
+.profile-photo{width:250px;height:290px}
+.buttons{justify-content:center}
+nav{padding:15px 0;align-items:flex-start;flex-direction:column;gap:12px}
+nav ul{gap:13px}
+nav ul a{font-size:11px}
+section{padding:75px 0}
 }
-
 @media(max-width:480px){
-
-    .container{
-        width:92%
-    }
-
-    .hero h1{
-        font-size:40px
-    }
-
-    .buttons{
-        flex-direction:column;
-        align-items:stretch
-    }
-
-    .btn{
-        width:100%
-    }
-
-    .section-title{
-        font-size:27px
-    }
-
-    .detection-image{
-        height:170px
-    }
+.container{width:92%}
+.hero h1{font-size:40px}
+.buttons{flex-direction:column;align-items:stretch}
+.btn{width:100%}
+.section-title{font-size:27px}
+.detection-image{height:170px}
 }
-
 @media(prefers-reduced-motion:reduce){
-
-    *,
-    *::before,
-    *::after{
-        scroll-behavior:auto!important;
-        animation-duration:.01ms!important;
-        transition-duration:.01ms!important
-    }
+*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
-
 </style>
 </head>
 
 <body>
-
-<!-- NAVIGATION -->
-
 <header>
 <div class="container">
 <nav>
-
 <a href="#home" class="logo">&lt;Sebin /&gt;</a>
-
 <ul>
 <li><a href="#home">Home</a></li>
 <li><a href="#about">About</a></li>
@@ -636,653 +129,271 @@ footer{
 <li><a href="#certifications">Certifications</a></li>
 <li><a href="#contact">Contact</a></li>
 </ul>
-
 </nav>
 </div>
 </header>
 
-<!-- HOME -->
-
 <section class="hero" id="home">
 <div class="container">
 <div class="hero-layout">
-
 <div class="hero-content">
-
 <div class="status">● OPEN TO CYBERSECURITY OPPORTUNITIES</div>
-
 <h1>Hi, I'm <span>Sebin Sibichen</span></h1>
-
 <h2>Junior SOC Analyst | Cybersecurity Analyst</h2>
-
-<p>
-MCA graduate with a Professional Diploma in Cybersecurity.
-Interested in SOC operations, SIEM monitoring, threat detection,
-log analysis and incident investigation.
-</p>
-
+<p>MCA graduate with a Professional Diploma in Cybersecurity. Interested in SOC operations, SIEM monitoring, threat detection, log analysis and incident investigation.</p>
 <div class="buttons">
-
-<a href="#projects" class="btn primary">
-Explore My Projects →
-</a>
-
-<a href="#contact" class="btn secondary">
-Get In Touch
-</a>
-
-<a href="./assets/resume/Sebin_Sibichen-Resume.pdf"
-target="_blank"
-rel="noopener noreferrer"
-class="btn secondary">
-View Resume ↗
-</a>
-
-<a href="./assets/resume/Sebin_Sibichen-Resume.pdf"
-class="btn secondary"
-download>
-Download CV ↓
-</a>
-
+<a href="#projects" class="btn primary">Explore My Projects →</a>
+<a href="#contact" class="btn secondary">Get In Touch</a>
+<a href="./assets/resume/Sebin_Sibichen-Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn secondary">View Resume ↗</a>
+<a href="./assets/resume/Sebin_Sibichen-Resume.pdf" class="btn secondary" download>Download CV ↓</a>
 </div>
 </div>
-
 <div class="profile-container">
-<img src="./assets/images/profile.jpeg"
-alt="Sebin Sibichen - Cybersecurity Analyst"
-class="profile-photo">
+<img src="./assets/images/profile.jpeg" alt="Sebin Sibichen - Cybersecurity Analyst" class="profile-photo">
 </div>
-
 </div>
 </div>
 </section>
-
-<!-- ABOUT -->
 
 <section id="about">
 <div class="container">
-
 <h2 class="section-title">About <span>Me</span></h2>
-
-<p class="section-subtitle">
-Get to know my cybersecurity journey.
-</p>
-
+<p class="section-subtitle">Get to know my cybersecurity journey.</p>
 <div class="about-content">
-
-<p>
-I'm Sebin Sibichen, an MCA graduate from Cochin University
-of Science and Technology (CUSAT), with a Professional
-Diploma in Cybersecurity from SMEC Labs.
-</p>
-
-<p>
-I have practical knowledge of Security Operations Center
-(SOC) activities, SIEM monitoring, security log analysis,
-Windows system administration, and networking.
-</p>
-
-<p>
-I have worked with Splunk, Sysmon, Windows Security Logs,
-and Kali Linux in hands-on cybersecurity lab environments.
-I enjoy investigating suspicious activities, analysing
-security events, and understanding real-world attack techniques.
-</p>
-
-<p>
-My career goal is to develop as a cybersecurity professional,
-continuously improve my technical skills, and contribute to
-protecting organizational systems and networks.
-</p>
-
+<p>I'm Sebin Sibichen, an MCA graduate from Cochin University of Science and Technology (CUSAT), with a Professional Diploma in Cybersecurity from SMEC Labs.</p>
+<p>I have practical knowledge of Security Operations Center (SOC) activities, SIEM monitoring, security log analysis, Windows system administration, and networking.</p>
+<p>I have worked with Splunk, Sysmon, Windows Security Logs, and Kali Linux in hands-on cybersecurity lab environments. I enjoy investigating suspicious activities, analysing security events, and understanding real-world attack techniques.</p>
+<p>My career goal is to develop as a cybersecurity professional, continuously improve my technical skills, and contribute to protecting organizational systems and networks.</p>
 </div>
 </div>
 </section>
-
-<!-- SKILLS -->
 
 <section id="skills">
 <div class="container">
-
 <h2 class="section-title">Technical <span>Skills</span></h2>
-
-<p class="section-subtitle">
-Technologies and areas I work with.
-</p>
-
+<p class="section-subtitle">Technologies and areas I work with.</p>
 <div class="skills-grid">
-
-<div class="skill-card">
-<h3>Security Operations</h3>
-<p>
-SOC Monitoring, Alert Triage, Threat Detection,
-Incident Investigation, Threat Hunting.
-</p>
-</div>
-
-<div class="skill-card">
-<h3>SIEM &amp; Log Analysis</h3>
-<p>
-Splunk Enterprise, SPL, Windows Security Logs,
-Sysmon, Event Analysis.
-</p>
-</div>
-
-<div class="skill-card">
-<h3>Networking</h3>
-<p>
-TCP/IP, DNS, DHCP, VLAN, NAT, Firewalls,
-VPN, Wireshark, Nmap.
-</p>
-</div>
-
-<div class="skill-card">
-<h3>Operating Systems</h3>
-<p>
-Windows Administration, Linux, Kali Linux,
-Active Directory, Windows Event Viewer.
-</p>
-</div>
-
-<div class="skill-card">
-<h3>Security Concepts</h3>
-<p>
-MITRE ATT&amp;CK, IOC Analysis, Vulnerability
-Assessment, Threat Intelligence.
-</p>
-</div>
-
-<div class="skill-card">
-<h3>Programming &amp; Tools</h3>
-<p>
-Python, SQL, PowerShell fundamentals, Git, GitHub.
-</p>
-</div>
-
+<div class="skill-card"><h3>Security Operations</h3><p>SOC Monitoring, Alert Triage, Threat Detection, Incident Investigation, Threat Hunting.</p></div>
+<div class="skill-card"><h3>SIEM &amp; Log Analysis</h3><p>Splunk Enterprise, SPL, Windows Security Logs, Sysmon, Event Analysis.</p></div>
+<div class="skill-card"><h3>Networking</h3><p>TCP/IP, DNS, DHCP, VLAN, NAT, Firewalls, VPN, Wireshark, Nmap.</p></div>
+<div class="skill-card"><h3>Operating Systems</h3><p>Windows Administration, Linux, Kali Linux, Active Directory, Windows Event Viewer.</p></div>
+<div class="skill-card"><h3>Security Concepts</h3><p>MITRE ATT&amp;CK, IOC Analysis, Vulnerability Assessment, Threat Intelligence.</p></div>
+<div class="skill-card"><h3>Programming &amp; Tools</h3><p>Python, SQL, PowerShell fundamentals, Git, GitHub.</p></div>
 </div>
 </div>
 </section>
-
-<!-- PROJECTS -->
 
 <section id="projects">
 <div class="container">
-
 <h2 class="section-title">My <span>Projects</span></h2>
-
-<p class="section-subtitle">
-Practical cybersecurity projects and lab environments.
-</p>
-
+<p class="section-subtitle">Practical cybersecurity projects and lab environments.</p>
 <div class="projects-grid">
 
 <div class="project-card">
-
 <h3>SOC Threat Detection &amp; Monitoring Lab</h3>
-
-<p>
-Built a home SOC lab using Splunk Enterprise to monitor
-Windows system activities. Configured Splunk Universal
-Forwarder to collect Windows Security Logs and Sysmon events.
-Developed SPL queries to investigate suspicious activities,
-failed logins, and process execution.
-</p>
-
-<div class="tags">
-<span>Splunk</span>
-<span>Sysmon</span>
-<span>Windows 11</span>
-<span>SPL</span>
-</div>
-
-<a class="project-link"
-href="https://github.com/SebinSibichen/SOC-Detection-Lab"
-target="_blank"
-rel="noopener noreferrer">
-View Project on GitHub →
-</a>
-
-<a class="project-link" href="#detections">
-View Detection Evidence ↓
-</a>
-
+<p>Built a home SOC lab using Splunk Enterprise to monitor Windows system activities. Configured Splunk Universal Forwarder to collect Windows Security Logs and Sysmon events. Developed SPL queries to investigate suspicious activities, failed logins, and process execution.</p>
+<div class="tags"><span>Splunk</span><span>Sysmon</span><span>Windows 11</span><span>SPL</span></div>
+<a class="project-link" href="https://github.com/SebinSibichen/SOC-Detection-Lab" target="_blank" rel="noopener noreferrer">View Project on GitHub →</a>
+<a class="project-link" href="#detections">View Detection Evidence ↓</a>
 </div>
 
 <div class="project-card">
-
 <h3>SOC Automation Lab</h3>
-
-<p>
-Planned SOC automation workflow integrating Splunk, n8n,
-VirusTotal, AbuseIPDB, and Jira to automate security alert
-enrichment and incident management.
-</p>
-
-<div class="tags">
-<span>Splunk</span>
-<span>n8n</span>
-<span>VirusTotal</span>
-<span>AbuseIPDB</span>
-<span>Jira</span>
-</div>
-
+<p>Planned SOC automation workflow integrating Splunk, n8n, VirusTotal, AbuseIPDB, and Jira to automate security alert enrichment and incident management.</p>
+<div class="tags"><span>Splunk</span><span>n8n</span><span>VirusTotal</span><span>AbuseIPDB</span><span>Jira</span></div>
 <span class="project-link">Status: Planned</span>
-
 </div>
 
 </div>
 </div>
 </section>
-
-<!-- DETECTION EVIDENCE -->
 
 <section id="detections">
 <div class="container">
-
-<h2 class="section-title">
-SOC Detection <span>Evidence</span>
-</h2>
-
-<p class="section-subtitle">
-Screenshots from my Splunk SOC lab demonstrating Windows
-log collection, Sysmon monitoring and security detection
-scenarios. Select an image to enlarge it.
-</p>
+<h2 class="section-title">SOC Detection <span>Evidence</span></h2>
+<p class="section-subtitle">Screenshots from my Splunk SOC lab demonstrating Windows log collection, Sysmon monitoring and security detection scenarios. Select an image to enlarge it.</p>
 
 <div class="detection-grid">
+<div class="detection-card"><img class="detection-image" src="./assets/images/detections/01-Splunk-Security-Logs.png" alt="Splunk Security Logs" loading="lazy"><div class="detection-info"><h3>01. Splunk Security Logs</h3><p>Windows Security event collection and monitoring through Splunk.</p><div class="detection-hint">Click image to enlarge ↗</div></div></div>
 
-<div class="detection-card">
-<img class="detection-image"
-src="./assets/images/detections/01-Splunk-Security-Logs.png"
-alt="Splunk Security Logs"
-loading="lazy">
-<div class="detection-info">
-<h3>01. Splunk Security Logs</h3>
-<p>Windows Security event collection and monitoring through Splunk.</p>
-<div class="detection-hint">Click image to enlarge ↗</div>
-</div>
-</div>
+<div class="detection-card"><img class="detection-image" src="./assets/images/detections/02-Sysmon-EventViewer.png" alt="Sysmon Event Viewer" loading="lazy"><div class="detection-info"><h3>02. Sysmon Event Viewer</h3><p>Sysmon telemetry recorded on the Windows lab machine.</p><div class="detection-hint">Click image to enlarge ↗</div></div></div>
 
-<div class="detection-card">
-<img class="detection-image"
-src="./assets/images/detections/02-Sysmon-EventViewer.png"
-alt="Sysmon Event Viewer"
-loading="lazy">
-<div class="detection-info">
-<h3>02. Sysmon Event Viewer</h3>
-<p>Sysmon telemetry recorded on the Windows lab machine.</p>
-<div class="detection-hint">Click image to enlarge ↗</div>
-</div>
-</div>
+<div class="detection-card"><img class="detection-image" src="./assets/images/detections/03-Failed-Logons.png" alt="Failed Logons" loading="lazy"><div class="detection-info"><h3>03. Failed Logons</h3><p>Analysis of failed authentication events to identify potentially suspicious login activity.</p><div class="detection-hint">Click image to enlarge ↗</div></div></div>
 
-<div class="detection-card">
-<img class="detection-image"
-src="./assets/images/detections/03-Failed-Logons.png"
-alt="Failed Logons"
-loading="lazy">
-<div class="detection-info">
-<h3>03. Failed Logons</h3>
-<p>Analysis of failed authentication events to identify potentially suspicious login activity.</p>
-<div class="detection-hint">Click image to enlarge ↗</div>
-</div>
-</div>
+<div class="detection-card"><img class="detection-image" src="./assets/images/detections/04-Suspicious-Port-Detection.png" alt="Suspicious Port Detection" loading="lazy"><div class="detection-info"><h3>04. Suspicious Port Detection</h3><p>Monitoring network-related events and investigating connections involving selected ports.</p><div class="detection-hint">Click image to enlarge ↗</div></div></div>
 
-<div class="detection-card">
-<img class="detection-image"
-src="./assets/images/detections/04-Suspicious-Port-Detection.png"
-alt="Suspicious Port Detection"
-loading="lazy">
-<div class="detection-info">
-<h3>04. Suspicious Port Detection</h3>
-<p>Monitoring network-related events and investigating connections involving selected ports.</p>
-<div class="detection-hint">Click image to enlarge ↗</div>
-</div>
-</div>
+<div class="detection-card"><img class="detection-image" src="./assets/images/detections/05-Process-Creation.png" alt="Process Creation" loading="lazy"><div class="detection-info"><h3>05. Process Creation</h3><p>Monitoring process creation events to understand application and command execution activity.</p><div class="detection-hint">Click image to enlarge ↗</div></div></div>
 
-<div class="detection-card">
-<img class="detection-image"
-src="./assets/images/detections/05-Process-Creation.png"
-alt="Process Creation"
-loading="lazy">
-<div class="detection-info">
-<h3>05. Process Creation</h3>
-<p>Monitoring process creation events to understand application and command execution activity.</p>
-<div class="detection-hint">Click image to enlarge ↗</div>
-</div>
-</div>
+<div class="detection-card"><img class="detection-image" src="./assets/images/detections/06-Credential-Access.png" alt="Credential Access" loading="lazy"><div class="detection-info"><h3>06. Credential Access</h3><p>Investigating activity associated with potential credential-access techniques.</p><div class="detection-hint">Click image to enlarge ↗</div></div></div>
 
-<div class="detection-card">
-<img class="detection-image"
-src="./assets/images/detections/06-Credential-Access.png"
-alt="Credential Access"
-loading="lazy">
-<div class="detection-info">
-<h3>06. Credential Access</h3>
-<p>Investigating activity associated with potential credential-access techniques.</p>
-<div class="detection-hint">Click image to enlarge ↗</div>
-</div>
-</div>
+<div class="detection-card"><img class="detection-image" src="./assets/images/detections/07-Registry-Persistence.png" alt="Registry Persistence" loading="lazy"><div class="detection-info"><h3>07. Registry Persistence</h3><p>Monitoring registry-related activity that may indicate persistence mechanisms.</p><div class="detection-hint">Click image to enlarge ↗</div></div></div>
 
-<div class="detection-card">
-<img class="detection-image"
-src="./assets/images/detections/07-Registry-Persistence.png"
-alt="Registry Persistence"
-loading="lazy">
-<div class="detection-info">
-<h3>07. Registry Persistence</h3>
-<p>Monitoring registry-related activity that may indicate persistence mechanisms.</p>
-<div class="detection-hint">Click image to enlarge ↗</div>
-</div>
-</div>
+<div class="detection-card"><img class="detection-image" src="./assets/images/detections/08-Encoded-PowerShell.png" alt="Encoded PowerShell" loading="lazy"><div class="detection-info"><h3>08. Encoded PowerShell</h3><p>Investigating encoded PowerShell command execution and potentially suspicious command-line activity.</p><div class="detection-hint">Click image to enlarge ↗</div></div></div>
 
-<div class="detection-card">
-<img class="detection-image"
-src="./assets/images/detections/08-Encoded-PowerShell.png"
-alt="Encoded PowerShell"
-loading="lazy">
-<div class="detection-info">
-<h3>08. Encoded PowerShell</h3>
-<p>Investigating encoded PowerShell command execution and potentially suspicious command-line activity.</p>
-<div class="detection-hint">Click image to enlarge ↗</div>
-</div>
-</div>
+<div class="detection-card"><img class="detection-image" src="./assets/images/detections/09-Remote-Desktop-Detection.png" alt="Remote Desktop Detection" loading="lazy"><div class="detection-info"><h3>09. Remote Desktop Detection</h3><p>Monitoring Remote Desktop-related authentication and connection activity.</p><div class="detection-hint">Click image to enlarge ↗</div></div></div>
 
-<div class="detection-card">
-<img class="detection-image"
-src="./assets/images/detections/09-Remote-Desktop-Detection.png"
-alt="Remote Desktop Detection"
-loading="lazy">
-<div class="detection-info">
-<h3>09. Remote Desktop Detection</h3>
-<p>Monitoring Remote Desktop-related authentication and connection activity.</p>
-<div class="detection-hint">Click image to enlarge ↗</div>
-</div>
-</div>
+<div class="detection-card"><img class="detection-image" src="./assets/images/detections/10-Scheduled-Tasks.png" alt="Scheduled Tasks" loading="lazy"><div class="detection-info"><h3>10. Scheduled Tasks</h3><p>Investigating scheduled task creation and activity that could be associated with persistence.</p><div class="detection-hint">Click image to enlarge ↗</div></div></div>
 
-<div class="detection-card">
-<img class="detection-image"
-src="./assets/images/detections/10-Scheduled-Tasks.png"
-alt="Scheduled Tasks"
-loading="lazy">
-<div class="detection-info">
-<h3>10. Scheduled Tasks</h3>
-<p>Investigating scheduled task creation and activity that could be associated with persistence.</p>
-<div class="detection-hint">Click image to enlarge ↗</div>
-</div>
-</div>
+<div class="detection-card"><img class="detection-image" src="./assets/images/detections/11-Living-Off-The-Land.png" alt="Living Off The Land" loading="lazy"><div class="detection-info"><h3>11. Living Off The Land</h3><p>Examining the use of legitimate system utilities in potentially suspicious activity.</p><div class="detection-hint">Click image to enlarge ↗</div></div></div>
 
-<div class="detection-card">
-<img class="detection-image"
-src="./assets/images/detections/11-Living-Off-The-Land.png"
-alt="Living Off The Land"
-loading="lazy">
-<div class="detection-info">
-<h3>11. Living Off The Land</h3>
-<p>Examining the use of legitimate system utilities in potentially suspicious activity.</p>
-<div class="detection-hint">Click image to enlarge ↗</div>
-</div>
-</div>
+<div class="detection-card"><img class="detection-image" src="./assets/images/detections/12-Services-Creation.png" alt="Services Creation" loading="lazy"><div class="detection-info"><h3>12. Services Creation</h3><p>Monitoring Windows service creation events and investigating newly registered services.</p><div class="detection-hint">Click image to enlarge ↗</div></div></div>
 
-<div class="detection-card">
-<img class="detection-image"
-src="./assets/images/detections/12-Services-Creation.png"
-alt="Services Creation"
-loading="lazy">
-<div class="detection-info">
-<h3>12. Services Creation</h3>
-<p>Monitoring Windows service creation events and investigating newly registered services.</p>
-<div class="detection-hint">Click image to enlarge ↗</div>
-</div>
-</div>
+<div class="detection-card"><img class="detection-image" src="./assets/images/detections/13-Suspicious-Parent-Child-Process.png" alt="Suspicious Parent Child Process" loading="lazy"><div class="detection-info"><h3>13. Suspicious Parent-Child Process</h3><p>Investigating unusual parent-child process relationships to identify potentially suspicious execution chains.</p><div class="detection-hint">Click image to enlarge ↗</div></div></div>
 
-<div class="detection-card">
-<img class="detection-image"
-src="./assets/images/detections/13-Suspicious-Parent-Child-Process.png"
-alt="Suspicious Parent Child Process"
-loading="lazy">
-<div class="detection-info">
-<h3>13. Suspicious Parent-Child Process</h3>
-<p>Investigating unusual parent-child process relationships to identify potentially suspicious execution chains.</p>
-<div class="detection-hint">Click image to enlarge ↗</div>
-</div>
-</div>
-
-<div class="detection-card">
-<img class="detection-image"
-src="./assets/images/detections/14-PowerShell-Activity.png"
-alt="PowerShell Activity"
-loading="lazy">
-<div class="detection-info">
-<h3>14. PowerShell Activity</h3>
-<p>Monitoring PowerShell execution and analysing available command and script activity logs.</p>
-<div class="detection-hint">Click image to enlarge ↗</div>
-</div>
-</div>
-
+<div class="detection-card"><img class="detection-image" src="./assets/images/detections/14-PowerShell-Activity.png" alt="PowerShell Activity" loading="lazy"><div class="detection-info"><h3>14. PowerShell Activity</h3><p>Monitoring PowerShell execution and analysing available command and script activity logs.</p><div class="detection-hint">Click image to enlarge ↗</div></div></div>
 </div>
 
 <div style="text-align:center;margin-top:40px">
-
-<a href="https://github.com/SebinSibichen/SOC-Detection-Lab"
-class="btn primary"
-target="_blank"
-rel="noopener noreferrer">
-Explore Complete SOC Lab on GitHub →
-</a>
-
+<a href="https://github.com/SebinSibichen/SOC-Detection-Lab" class="btn primary" target="_blank" rel="noopener noreferrer">Explore Complete SOC Lab on GitHub →</a>
 </div>
 </div>
 </section>
 
-<!-- IMAGE LIGHTBOX -->
-
-<div class="lightbox"
-id="lightbox"
-role="dialog"
-aria-modal="true"
-aria-label="Expanded detection screenshot">
-
-<button class="lightbox-close"
-id="lightboxClose"
-aria-label="Close image">
-&times;
-</button>
-
-<img id="lightboxImage"
-src=""
-alt="Expanded SOC detection screenshot">
-
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded detection screenshot">
+<button class="lightbox-close" id="lightboxClose" aria-label="Close image">&times;</button>
+<img id="lightboxImage" src="" alt="Expanded SOC detection screenshot">
 </div>
-
-<!-- PROFESSIONAL EXPERIENCE -->
 
 <section id="experience">
 <div class="container">
-
-<h2 class="section-title">
-Professional <span>Experience</span>
-</h2>
-
-<p class="section-subtitle">
-My practical learning and experience.
-</p>
+<h2 class="section-title">Professional <span>Experience</span></h2>
+<p class="section-subtitle">My practical learning and experience.</p>
 
 <div class="experience-card">
-
 <h3>Cybersecurity / SOC Intern</h3>
-
 <p><strong>SMEC Technologies</strong></p>
-
 <p>February 2026 – October 2026</p>
-
-<p>
-Cybersecurity internship experience involving technical
-learning, SOC concepts, security monitoring, and hands-on
-cybersecurity lab activities.
-</p>
-
-<a href="./assets/images/certificates/internship-certificate.jpeg"
-target="_blank"
-rel="noopener noreferrer"
-class="certificate-btn">
-View Internship Certificate ↗
-</a>
-
+<p>Cybersecurity internship experience involving technical learning, SOC concepts, security monitoring, and hands-on cybersecurity lab activities.</p>
+<a href="./assets/images/certificates/internship-certificate.jpeg" target="_blank" rel="noopener noreferrer" class="certificate-btn">View Internship Certificate ↗</a>
 </div>
+
 </div>
 </section>
 
-<!-- CERTIFICATIONS -->
-
 <section id="certifications">
 <div class="container">
-
-<h2 class="section-title">
-My <span>Certifications</span>
-</h2>
-
-<p class="section-subtitle">
-Professional training and technical qualifications.
-</p>
+<h2 class="section-title">My <span>Certifications</span></h2>
+<p class="section-subtitle">Professional certifications and academic qualifications. Select a button to view the certificate image.</p>
 
 <div class="cert-grid">
+
+<h3 class="cert-category">Cybersecurity</h3>
+
+<div class="cert-card">
+<h3>CompTIA Cybersecurity Analyst Professional</h3>
+<p>CompTIA</p>
+<a class="certificate-btn" href="./assets/images/certificates/comptia-cybersecurity-analyst-professional.jpeg" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+</div>
 
 <div class="cert-card">
 <h3>Professional Diploma in Cybersecurity</h3>
 <p>SMEC Labs</p>
+<a class="certificate-btn" href="./assets/images/certificates/professional-diploma-cybersecurity.jpeg" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
 </div>
 
-<div class="cert-card">
-<h3>Red Hat Certified System Administrator</h3>
-<p>RHCSA</p>
-</div>
-
-<div class="cert-card">
-<h3>Microsoft Azure Administrator</h3>
-<p>Microsoft Certification</p>
-</div>
-
-<div class="cert-card">
-<h3>CompTIA A+</h3>
-<p>Technical Certification</p>
-</div>
-
-<div class="cert-card">
-<h3>CompTIA Network+</h3>
-<p>Networking Certification</p>
-</div>
+<h3 class="cert-category">Networking</h3>
 
 <div class="cert-card">
 <h3>Cisco CCNA</h3>
-<p>Networking Certification</p>
+<p>Cisco Certified Network Associate</p>
+<a class="certificate-btn" href="./assets/images/certificates/ccna.jpeg" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
 </div>
 
 <div class="cert-card">
 <h3>Cisco CCNP</h3>
-<p>Advanced Networking Certification</p>
+<p>Cisco Certified Network Professional</p>
+<a class="certificate-btn" href="./assets/images/certificates/ccnp.jpeg" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+</div>
+
+<div class="cert-card">
+<h3>CompTIA Network+</h3>
+<p>CompTIA Networking Certification</p>
+<a class="certificate-btn" href="./assets/images/certificates/comptia-network-plus.jpeg" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+</div>
+
+<h3 class="cert-category">System Administration &amp; IT Support</h3>
+
+<div class="cert-card">
+<h3>Red Hat Certified System Administrator (RHCSA)</h3>
+<p>Red Hat</p>
+<a class="certificate-btn" href="./assets/images/certificates/rhcsa.jpeg" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+</div>
+
+<div class="cert-card">
+<h3>Microsoft Certified: Windows Server Hybrid Administrator Associate</h3>
+<p>Microsoft</p>
+<a class="certificate-btn" href="./assets/images/certificates/microsoft-hybrid-administrator-associate.jpeg" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+</div>
+
+<div class="cert-card">
+<h3>CompTIA A+</h3>
+<p>CompTIA IT Support Certification</p>
+<a class="certificate-btn" href="./assets/images/certificates/comptia-a-plus.jpeg" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+</div>
+
+<h3 class="cert-category">Academic Qualifications</h3>
+
+<div class="cert-card">
+<h3>Master of Computer Applications (MCA)</h3>
+<p>Cochin University of Science and Technology (CUSAT)</p>
+<a class="certificate-btn" href="./assets/images/certificates/mca.jpeg" target="_blank" rel="noopener noreferrer">View Degree Certificate ↗</a>
+</div>
+
+<div class="cert-card">
+<h3>Bachelor of Computer Applications (BCA)</h3>
+<p>Undergraduate Degree</p>
+<a class="certificate-btn" href="./assets/images/certificates/bca.jpeg" target="_blank" rel="noopener noreferrer">View Degree Certificate ↗</a>
 </div>
 
 </div>
 </div>
 </section>
-
-<!-- CONTACT -->
 
 <section id="contact">
 <div class="container">
-
 <div class="contact-box">
-
 <h2>Let's Connect!</h2>
-
-<p>
-Interested in cybersecurity, SOC operations, and new
-opportunities. Feel free to connect with me.
-</p>
-
+<p>Interested in cybersecurity, SOC operations, and new opportunities. Feel free to connect with me.</p>
 <div class="social-links">
-
-<a href="https://github.com/SebinSibichen"
-target="_blank"
-rel="noopener noreferrer">
-GitHub
-</a>
-
-<a href="https://www.linkedin.com/in/sebinsibichen/"
-target="_blank"
-rel="noopener noreferrer">
-LinkedIn
-</a>
-
+<a href="https://github.com/SebinSibichen" target="_blank" rel="noopener noreferrer">GitHub</a>
+<a href="https://www.linkedin.com/in/sebinsibichen/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
 </div>
 </div>
 </div>
 </section>
 
-<!-- FOOTER -->
-
 <footer>
-
 <p>© 2026 Sebin Sibichen | Cybersecurity Portfolio</p>
-
 <p>Designed with passion for Cybersecurity.</p>
-
 </footer>
 
-<!-- JAVASCRIPT -->
-
 <script>
+const lightbox=document.getElementById("lightbox");
+const lightboxImage=document.getElementById("lightboxImage");
+const lightboxClose=document.getElementById("lightboxClose");
 
-const lightbox = document.getElementById("lightbox");
-
-const lightboxImage = document.getElementById("lightboxImage");
-
-const lightboxClose = document.getElementById("lightboxClose");
-
-document.querySelectorAll(".detection-image").forEach(image => {
-
-    image.addEventListener("click", function(){
-
-        lightboxImage.src = this.src;
-
-        lightboxImage.alt = this.alt;
-
-        lightbox.classList.add("active");
-
-    });
-
+document.querySelectorAll(".detection-image").forEach(image=>{
+image.addEventListener("click",function(){
+lightboxImage.src=this.src;
+lightboxImage.alt=this.alt;
+lightbox.classList.add("active");
+});
 });
 
 function closeLightbox(){
-
-    lightbox.classList.remove("active");
-
-    lightboxImage.src = "";
-
+lightbox.classList.remove("active");
+lightboxImage.src="";
 }
 
-lightboxClose.addEventListener("click", closeLightbox);
+lightboxClose.addEventListener("click",closeLightbox);
 
-lightbox.addEventListener("click", event => {
-
-    if(event.target === lightbox){
-
-        closeLightbox();
-
-    }
-
+lightbox.addEventListener("click",event=>{
+if(event.target===lightbox)closeLightbox();
 });
 
-document.addEventListener("keydown", event => {
-
-    if(event.key === "Escape"){
-
-        closeLightbox();
-
-    }
-
+document.addEventListener("keydown",event=>{
+if(event.key==="Escape")closeLightbox();
 });
-
 </script>
 
 </body>
